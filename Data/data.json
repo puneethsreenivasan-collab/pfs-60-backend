@@ -1,0 +1,4857 @@
+{
+  "users": [
+    {
+      "UserName": "Puneeths",
+      "FirstName": "Puneeth",
+      "LastName": "s",
+      "Email": "puneethsreenivasan@codegnan.com",
+      "PhoneNumber": "7996115319",
+      "Gender": "Male",
+      "Password": "Puneeths@2001",
+      "ConfirmPassword": "Puneeths@2001",
+      "Role": "user",
+      "id": "QpmOaFbw3Rw"
+    }
+  ],
+  "coverImages": [
+    {
+      "id": "1",
+      "imgName": "Essential Store",
+      "url": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/d878e27a-f64d-45c9-bd9b-ee257b49894f1604906586980-42-Banner-EssentialStore.jpg",
+      "category": "Mens"
+    },
+    {
+      "id": "2",
+      "imgName": "Logo Mania",
+      "url": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/630c5d84-b4fa-4ba8-aa92-c91cd134b9201604906586823-39-Banner-LogoMania.jpg",
+      "category": "Mens"
+    },
+    {
+      "id": "3",
+      "imgName": "All Organic",
+      "url": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/cd843509-16fe-4437-a814-90f3eea6bb4b1604906586922-41-Banner-AllOrganic.jpg",
+      "category": "Womens"
+    },
+    {
+      "id": "4",
+      "imgName": "Uniquely Myntra",
+      "url": "https://assets.myntassets.com/w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/bb420f64-fea8-4d66-87b7-03c7f7fb6e621604906587041-43-Banner-Uniquely-Myntra.jpg",
+      "category": "Mens"
+    },
+    {
+      "id": "5",
+      "imgName": "Character Store",
+      "url": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "category": "Kids"
+    },
+    {
+      "id": "6",
+      "imgName": "Active Wear Store",
+      "url": "https://assets.myntassets.com/w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/1ac6219d-54b8-484e-813b-c239bb9880141604906587091-44-Banner-ActiveWearStore.jpg",
+      "category": "Mens"
+    },
+    {
+      "id": "7",
+      "imgName": "Men T-Shirts",
+      "url": "https://constant.myntassets.com/pwa/assets/img/b2d6cb61-2796-46ba-b813-bf723c8fc27e1559216808945-Men-category-cards_01_tshirts.jpg",
+      "category": "Mens"
+    },
+    {
+      "id": "8",
+      "imgName": "Men Casual Shoes",
+      "url": "https://constant.myntassets.com/pwa/assets/img/c05e6606-cd11-4d96-895c-b1b8defc2d871559216808925-Men-category-cards_03_casual_shoes.jpg",
+      "category": "Mens"
+    },
+    {
+      "id": "9",
+      "imgName": "Men Jeans",
+      "url": "https://constant.myntassets.com/pwa/assets/img/1f2ab0ea-e6a3-4efe-b248-cbec95a900161559216808913-Men-category-cards_04_jeans.jpg",
+      "category": "Mens"
+    },
+    {
+      "id": "10",
+      "imgName": "Men Trousers",
+      "url": "https://constant.myntassets.com/pwa/assets/img/f8262050-fe52-4390-98b8-21c634e09bae1559216808891-Men-category-cards_06_trousers.jpg",
+      "category": "Mens"
+    },
+    {
+      "id": "11",
+      "imgName": "Women Tops",
+      "url": "https://constant.myntassets.com/pwa/assets/img/a876ce8c-5b1d-4b87-a5cd-626f20b8c1171559216916411-women-category-cards_03_tops.jpg",
+      "category": "Womens"
+    },
+    {
+      "id": "12",
+      "imgName": "Women Kurta Sets",
+      "url": "https://constant.myntassets.com/pwa/assets/img/4d76fbbe-d72b-4df3-86f9-59e7152b66b51559216916400-women-category-cards_04_kurta_Sets.jpg",
+      "category": "Womens"
+    },
+    {
+      "id": "13",
+      "imgName": "Women T-Shirts",
+      "url": "https://constant.myntassets.com/pwa/assets/img/3fd040fc-431d-4060-9469-f0c11b7329121559216916380-women-category-cards_06_tshirts.jpg",
+      "category": "Womens"
+    },
+    {
+      "id": "14",
+      "imgName": "Men Shirts",
+      "url": "https://constant.myntassets.com/pwa/assets/img/3c637a0a-0cda-45a7-8ce8-5bb212d4b6411559216808935-Men-category-cards_02_shirts.jpg",
+      "category": "Mens"
+    },
+    {
+      "id": "15",
+      "imgName": "Ethnic Wear",
+      "url": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/c22c8c4b-753a-4f90-8def-511d2ed6caf31604906586731-37-Essentials-EthnicWear.jpg",
+      "category": "Mens"
+    },
+    {
+      "id": "16",
+      "imgName": "Flip Flops and Sandals",
+      "url": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/33368b8b-8702-4108-96a9-b8fa5b7ed36f1604906586455-31-Essentials-FlipFlop_sandals.jpg",
+      "category": "Mens"
+    },
+    {
+      "id": "17",
+      "imgName": "Shorts",
+      "url": "https://assets.myntassets.com/f_webp,w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/29baf945-9e5b-4f0e-bb05-0ce65c57f9c91604906586502-32-Essentials-Shorts.jpg",
+      "category": "Mens"
+    },
+    {
+      "id": "18",
+      "imgName": "Onesies",
+      "url": "https://assets.myntassets.com/f_webp,w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/4e6eefd3-3355-4c1c-851e-48a49c97d5b31604906586407-30-Essentials-Onesies.jpg",
+      "category": "Kids"
+    },
+    {
+      "id": "19",
+      "imgName": "T-Shirts and Tops",
+      "url": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/c75a2039-4199-4174-b1b9-fecd30f7d3f91604906586359-29-Essentials-Tshirts_Tops.jpg",
+      "category": "Womens"
+    },
+    {
+      "id": "20",
+      "imgName": "Nightwear and Innerwear",
+      "url": "https://assets.myntassets.com/f_webp,w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/efc4b19d-179f-4437-961c-839df50299a51604906586690-36-Essentials-Night_innerwear.jpg",
+      "category": "Mens"
+    },
+    {
+      "id": "21",
+      "imgName": "Dresses",
+      "url": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/2ab2f5b3-441a-430c-a605-2ac9d06007c01604906586315-28-Essentials-Dresses.jpg",
+      "category": "Womens"
+    },
+    {
+      "id": "22",
+      "imgName": "Chicco",
+      "url": "https://assets.myntassets.com/f_webp,w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/37147834-2bc5-4cdb-8eb9-68bf0fd48ca01604906586191-25-IconicBrands-Chicco.jpg",
+      "category": "Kids"
+    },
+    {
+      "id": "23",
+      "imgName": "M&S",
+      "url": "https://assets.myntassets.com/f_webp,w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/f23d49ee-a598-4039-a6cd-33dab8a7e2011604906586056-22-IconicBrands-M_S.jpg",
+      "category": "Mens"
+    },
+    {
+      "id": "24",
+      "imgName": "Tommy Hilfiger",
+      "url": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/0f9ec937-304a-433a-9433-5409c556831c1604906586152-24-IconicBrands-TommyHilfiger.jpg",
+      "category": "Mens"
+    },
+    {
+      "id": "25",
+      "imgName": "Mango Kids",
+      "url": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/2ba882da-667c-4f6e-a27e-292d0ffe477a1604906586228-26-IconicBrands-MangoKids.jpg",
+      "category": "Kids"
+    }
+  ],
+  "productsList": [
+    {
+      "id": "1",
+      "sku": "FS-ME-0001",
+      "brand": "Roadster",
+      "name": "Black Cotton Graphic T-Shirt - Everyday",
+      "price": 499,
+      "originalPrice": 550,
+      "discountPercent": 10,
+      "rating": 3.6,
+      "ratingCount": 474,
+      "description": "Black Cotton Graphic T-Shirt - Everyday. designed for everyday comfort and easy styling. Suitable for casual, everyday wear.",
+      "category": "Mens",
+      "subCategory": "T-Shirts",
+      "gender": "Mens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Black",
+        "White",
+        "Navy",
+        "Olive"
+      ],
+      "selectedColor": "Black",
+      "material": "Cotton",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 3,
+      "image": "https://constant.myntassets.com/pwa/assets/img/b2d6cb61-2796-46ba-b813-bf723c8fc27e1559216808945-Men-category-cards_01_tshirts.jpg",
+      "isFeatured": true,
+      "isActive": true,
+      "imageAlt": "Black Cotton Graphic T-Shirt - Everyday"
+    },
+    {
+      "id": "2",
+      "sku": "FS-ME-0002",
+      "brand": "Mast & Harbour",
+      "name": "White Slim Fit Casual Shirt - Modern",
+      "price": 1199,
+      "originalPrice": 1410,
+      "discountPercent": 15,
+      "rating": 3.7,
+      "ratingCount": 1144,
+      "description": "White Slim Fit Casual Shirt - Modern. featuring a versatile silhouette for a contemporary wardrobe. Suitable for casual, work wear.",
+      "category": "Mens",
+      "subCategory": "Shirts",
+      "gender": "Mens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Blue",
+        "White",
+        "Green",
+        "Beige"
+      ],
+      "selectedColor": "White",
+      "material": "Cotton",
+      "occasion": [
+        "Casual",
+        "Work"
+      ],
+      "season": "Summer",
+      "stock": 31,
+      "image": "https://constant.myntassets.com/pwa/assets/img/3c637a0a-0cda-45a7-8ce8-5bb212d4b6411559216808935-Men-category-cards_02_shirts.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "White Slim Fit Casual Shirt - Modern"
+    },
+    {
+      "id": "3",
+      "sku": "FS-ME-0003",
+      "brand": "The Indian Garage Co.",
+      "name": "Grey Slim Fit Mid-Rise Jeans - Urban",
+      "price": 1999,
+      "originalPrice": 2500,
+      "discountPercent": 20,
+      "rating": 3.8,
+      "ratingCount": 932,
+      "description": "Grey Slim Fit Mid-Rise Jeans - Urban. made with a comfortable feel and a finish suited to regular wear. Suitable for casual, everyday wear.",
+      "category": "Mens",
+      "subCategory": "Jeans",
+      "gender": "Mens",
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "colors": [
+        "Blue",
+        "Black",
+        "Grey"
+      ],
+      "selectedColor": "Grey",
+      "material": "Denim",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "Winter",
+      "stock": 17,
+      "image": "https://constant.myntassets.com/pwa/assets/img/1f2ab0ea-e6a3-4efe-b248-cbec95a900161559216808913-Men-category-cards_04_jeans.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Grey Slim Fit Mid-Rise Jeans - Urban"
+    },
+    {
+      "id": "4",
+      "sku": "FS-ME-0004",
+      "brand": "Peter England",
+      "name": "Olive Regular Fit Chinos - Weekend",
+      "price": 799,
+      "originalPrice": 1070,
+      "discountPercent": 25,
+      "rating": 3.9,
+      "ratingCount": 437,
+      "description": "Olive Regular Fit Chinos - Weekend. an easy-to-pair wardrobe staple for casual and occasion styling. Suitable for work, casual wear.",
+      "category": "Mens",
+      "subCategory": "Trousers",
+      "gender": "Mens",
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "colors": [
+        "Beige",
+        "Navy",
+        "Black",
+        "Olive"
+      ],
+      "selectedColor": "Olive",
+      "material": "Cotton Blend",
+      "occasion": [
+        "Work",
+        "Casual"
+      ],
+      "season": "All Season",
+      "stock": 69,
+      "image": "https://constant.myntassets.com/pwa/assets/img/f8262050-fe52-4390-98b8-21c634e09bae1559216808891-Men-category-cards_06_trousers.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Olive Regular Fit Chinos - Weekend"
+    },
+    {
+      "id": "5",
+      "sku": "FS-ME-0005",
+      "brand": "HIGHLANDER",
+      "name": "Black Low-Top Lace-Up Sneakers - Smart",
+      "price": 1499,
+      "originalPrice": 2140,
+      "discountPercent": 30,
+      "rating": 4,
+      "ratingCount": 374,
+      "description": "Black Low-Top Lace-Up Sneakers - Smart. combining practical details with a clean, versatile look. Suitable for casual, everyday wear.",
+      "category": "Mens",
+      "subCategory": "Casual Shoes",
+      "gender": "Mens",
+      "sizes": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "colors": [
+        "White",
+        "Black",
+        "Grey"
+      ],
+      "selectedColor": "Black",
+      "material": "Synthetic",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 75,
+      "image": "https://constant.myntassets.com/pwa/assets/img/c05e6606-cd11-4d96-895c-b1b8defc2d871559216808925-Men-category-cards_03_casual_shoes.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Black Low-Top Lace-Up Sneakers - Smart"
+    },
+    {
+      "id": "6",
+      "sku": "FS-ME-0006",
+      "brand": "U.S. Polo Assn.",
+      "name": "Olive Lightweight Zip-Front Jacket - Everyday",
+      "price": 2499,
+      "originalPrice": 3840,
+      "discountPercent": 35,
+      "rating": 4.1,
+      "ratingCount": 1746,
+      "description": "Olive Lightweight Zip-Front Jacket - Everyday. designed for everyday comfort and easy styling. Suitable for casual, winter wear.",
+      "category": "Mens",
+      "subCategory": "Jackets",
+      "gender": "Mens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "Navy",
+        "Olive"
+      ],
+      "selectedColor": "Olive",
+      "material": "Polyester",
+      "occasion": [
+        "Casual",
+        "Winter"
+      ],
+      "season": "Summer",
+      "stock": 4,
+      "image": "https://assets.myntassets.com/w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/1ac6219d-54b8-484e-813b-c239bb9880141604906587091-44-Banner-ActiveWearStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Olive Lightweight Zip-Front Jacket - Everyday"
+    },
+    {
+      "id": "7",
+      "sku": "FS-ME-0007",
+      "brand": "Allen Solly",
+      "name": "Black Cotton Regular Fit Shorts - Modern",
+      "price": 1199,
+      "originalPrice": 1330,
+      "discountPercent": 10,
+      "rating": 4.2,
+      "ratingCount": 140,
+      "description": "Black Cotton Regular Fit Shorts - Modern. featuring a versatile silhouette for a contemporary wardrobe. Suitable for casual, summer wear.",
+      "category": "Mens",
+      "subCategory": "Shorts",
+      "gender": "Mens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "Navy",
+        "Khaki"
+      ],
+      "selectedColor": "Black",
+      "material": "Cotton",
+      "occasion": [
+        "Casual",
+        "Summer"
+      ],
+      "season": "Winter",
+      "stock": 11,
+      "image": "https://assets.myntassets.com/f_webp,w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/29baf945-9e5b-4f0e-bb05-0ce65c57f9c91604906586502-32-Essentials-Shorts.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Black Cotton Regular Fit Shorts - Modern"
+    },
+    {
+      "id": "8",
+      "sku": "FS-ME-0008",
+      "brand": "WROGN",
+      "name": "White Printed Straight Kurta - Urban",
+      "price": 1999,
+      "originalPrice": 2350,
+      "discountPercent": 15,
+      "rating": 4.3,
+      "ratingCount": 913,
+      "description": "White Printed Straight Kurta - Urban. made with a comfortable feel and a finish suited to regular wear. Suitable for festive, traditional wear.",
+      "category": "Mens",
+      "subCategory": "Ethnic Wear",
+      "gender": "Mens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Blue",
+        "White",
+        "Maroon"
+      ],
+      "selectedColor": "White",
+      "material": "Cotton",
+      "occasion": [
+        "Festive",
+        "Traditional"
+      ],
+      "season": "All Season",
+      "stock": 29,
+      "image": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/c22c8c4b-753a-4f90-8def-511d2ed6caf31604906586731-37-Essentials-EthnicWear.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "White Printed Straight Kurta - Urban"
+    },
+    {
+      "id": "9",
+      "sku": "FS-ME-0009",
+      "brand": "U.S. Polo Assn.",
+      "name": "Black Cotton Graphic T-Shirt - Weekend",
+      "price": 499,
+      "originalPrice": 620,
+      "discountPercent": 20,
+      "rating": 4.4,
+      "ratingCount": 2087,
+      "description": "Black Cotton Graphic T-Shirt - Weekend. an easy-to-pair wardrobe staple for casual and occasion styling. Suitable for casual, everyday wear.",
+      "category": "Mens",
+      "subCategory": "T-Shirts",
+      "gender": "Mens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Black",
+        "White",
+        "Navy",
+        "Olive"
+      ],
+      "selectedColor": "Black",
+      "material": "Cotton",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 77,
+      "image": "https://constant.myntassets.com/pwa/assets/img/b2d6cb61-2796-46ba-b813-bf723c8fc27e1559216808945-Men-category-cards_01_tshirts.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Black Cotton Graphic T-Shirt - Weekend"
+    },
+    {
+      "id": "10",
+      "sku": "FS-ME-0010",
+      "brand": "Allen Solly",
+      "name": "White Slim Fit Casual Shirt - Smart",
+      "price": 1499,
+      "originalPrice": 2000,
+      "discountPercent": 25,
+      "rating": 4.5,
+      "ratingCount": 126,
+      "description": "White Slim Fit Casual Shirt - Smart. combining practical details with a clean, versatile look. Suitable for casual, work wear.",
+      "category": "Mens",
+      "subCategory": "Shirts",
+      "gender": "Mens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Blue",
+        "White",
+        "Green",
+        "Beige"
+      ],
+      "selectedColor": "White",
+      "material": "Cotton",
+      "occasion": [
+        "Casual",
+        "Work"
+      ],
+      "season": "Summer",
+      "stock": 71,
+      "image": "https://constant.myntassets.com/pwa/assets/img/3c637a0a-0cda-45a7-8ce8-5bb212d4b6411559216808935-Men-category-cards_02_shirts.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "White Slim Fit Casual Shirt - Smart"
+    },
+    {
+      "id": "11",
+      "sku": "FS-ME-0011",
+      "brand": "WROGN",
+      "name": "Black Slim Fit Mid-Rise Jeans - Everyday",
+      "price": 2499,
+      "originalPrice": 3570,
+      "discountPercent": 30,
+      "rating": 4.6,
+      "ratingCount": 832,
+      "description": "Black Slim Fit Mid-Rise Jeans - Everyday. designed for everyday comfort and easy styling. Suitable for casual, everyday wear.",
+      "category": "Mens",
+      "subCategory": "Jeans",
+      "gender": "Mens",
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "colors": [
+        "Blue",
+        "Black",
+        "Grey"
+      ],
+      "selectedColor": "Black",
+      "material": "Denim",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "Winter",
+      "stock": 83,
+      "image": "https://constant.myntassets.com/pwa/assets/img/1f2ab0ea-e6a3-4efe-b248-cbec95a900161559216808913-Men-category-cards_04_jeans.jpg",
+      "isFeatured": true,
+      "isActive": true,
+      "imageAlt": "Black Slim Fit Mid-Rise Jeans - Everyday"
+    },
+    {
+      "id": "12",
+      "sku": "FS-ME-0012",
+      "brand": "HERE&NOW",
+      "name": "Olive Regular Fit Chinos - Modern",
+      "price": 799,
+      "originalPrice": 1230,
+      "discountPercent": 35,
+      "rating": 4.7,
+      "ratingCount": 2250,
+      "description": "Olive Regular Fit Chinos - Modern. featuring a versatile silhouette for a contemporary wardrobe. Suitable for work, casual wear.",
+      "category": "Mens",
+      "subCategory": "Trousers",
+      "gender": "Mens",
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "colors": [
+        "Beige",
+        "Navy",
+        "Black",
+        "Olive"
+      ],
+      "selectedColor": "Olive",
+      "material": "Cotton Blend",
+      "occasion": [
+        "Work",
+        "Casual"
+      ],
+      "season": "All Season",
+      "stock": 53,
+      "image": "https://constant.myntassets.com/pwa/assets/img/f8262050-fe52-4390-98b8-21c634e09bae1559216808891-Men-category-cards_06_trousers.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Olive Regular Fit Chinos - Modern"
+    },
+    {
+      "id": "13",
+      "sku": "FS-ME-0013",
+      "brand": "Campus Sutra",
+      "name": "White Low-Top Lace-Up Sneakers - Urban",
+      "price": 1999,
+      "originalPrice": 2220,
+      "discountPercent": 10,
+      "rating": 4.8,
+      "ratingCount": 920,
+      "description": "White Low-Top Lace-Up Sneakers - Urban. made with a comfortable feel and a finish suited to regular wear. Suitable for casual, everyday wear.",
+      "category": "Mens",
+      "subCategory": "Casual Shoes",
+      "gender": "Mens",
+      "sizes": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "colors": [
+        "White",
+        "Black",
+        "Grey"
+      ],
+      "selectedColor": "White",
+      "material": "Synthetic",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 57,
+      "image": "https://constant.myntassets.com/pwa/assets/img/c05e6606-cd11-4d96-895c-b1b8defc2d871559216808925-Men-category-cards_03_casual_shoes.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "White Low-Top Lace-Up Sneakers - Urban"
+    },
+    {
+      "id": "14",
+      "sku": "FS-ME-0014",
+      "brand": "Roadster",
+      "name": "Navy Lightweight Zip-Front Jacket - Weekend",
+      "price": 499,
+      "originalPrice": 590,
+      "discountPercent": 15,
+      "rating": 4.9,
+      "ratingCount": 2431,
+      "description": "Navy Lightweight Zip-Front Jacket - Weekend. an easy-to-pair wardrobe staple for casual and occasion styling. Suitable for casual, winter wear.",
+      "category": "Mens",
+      "subCategory": "Jackets",
+      "gender": "Mens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "Navy",
+        "Olive"
+      ],
+      "selectedColor": "Navy",
+      "material": "Polyester",
+      "occasion": [
+        "Casual",
+        "Winter"
+      ],
+      "season": "Summer",
+      "stock": 35,
+      "image": "https://assets.myntassets.com/w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/1ac6219d-54b8-484e-813b-c239bb9880141604906587091-44-Banner-ActiveWearStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Navy Lightweight Zip-Front Jacket - Weekend"
+    },
+    {
+      "id": "15",
+      "sku": "FS-ME-0015",
+      "brand": "Mast & Harbour",
+      "name": "Khaki Cotton Regular Fit Shorts - Smart",
+      "price": 1199,
+      "originalPrice": 1500,
+      "discountPercent": 20,
+      "rating": 3.6,
+      "ratingCount": 44,
+      "description": "Khaki Cotton Regular Fit Shorts - Smart. combining practical details with a clean, versatile look. Suitable for casual, summer wear.",
+      "category": "Mens",
+      "subCategory": "Shorts",
+      "gender": "Mens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "Navy",
+        "Khaki"
+      ],
+      "selectedColor": "Khaki",
+      "material": "Cotton",
+      "occasion": [
+        "Casual",
+        "Summer"
+      ],
+      "season": "Winter",
+      "stock": 20,
+      "image": "https://assets.myntassets.com/f_webp,w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/29baf945-9e5b-4f0e-bb05-0ce65c57f9c91604906586502-32-Essentials-Shorts.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Khaki Cotton Regular Fit Shorts - Smart"
+    },
+    {
+      "id": "16",
+      "sku": "FS-ME-0016",
+      "brand": "The Indian Garage Co.",
+      "name": "Blue Printed Straight Kurta - Everyday",
+      "price": 2499,
+      "originalPrice": 3330,
+      "discountPercent": 25,
+      "rating": 3.7,
+      "ratingCount": 1749,
+      "description": "Blue Printed Straight Kurta - Everyday. designed for everyday comfort and easy styling. Suitable for festive, traditional wear.",
+      "category": "Mens",
+      "subCategory": "Ethnic Wear",
+      "gender": "Mens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Blue",
+        "White",
+        "Maroon"
+      ],
+      "selectedColor": "Blue",
+      "material": "Cotton",
+      "occasion": [
+        "Festive",
+        "Traditional"
+      ],
+      "season": "All Season",
+      "stock": 43,
+      "image": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/c22c8c4b-753a-4f90-8def-511d2ed6caf31604906586731-37-Essentials-EthnicWear.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Blue Printed Straight Kurta - Everyday"
+    },
+    {
+      "id": "17",
+      "sku": "FS-ME-0017",
+      "brand": "Roadster",
+      "name": "Black Cotton Graphic T-Shirt - Modern",
+      "price": 799,
+      "originalPrice": 1140,
+      "discountPercent": 30,
+      "rating": 3.8,
+      "ratingCount": 1156,
+      "description": "Black Cotton Graphic T-Shirt - Modern. featuring a versatile silhouette for a contemporary wardrobe. Suitable for casual, everyday wear.",
+      "category": "Mens",
+      "subCategory": "T-Shirts",
+      "gender": "Mens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Black",
+        "White",
+        "Navy",
+        "Olive"
+      ],
+      "selectedColor": "Black",
+      "material": "Cotton",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 19,
+      "image": "https://constant.myntassets.com/pwa/assets/img/b2d6cb61-2796-46ba-b813-bf723c8fc27e1559216808945-Men-category-cards_01_tshirts.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Black Cotton Graphic T-Shirt - Modern"
+    },
+    {
+      "id": "18",
+      "sku": "FS-ME-0018",
+      "brand": "Mast & Harbour",
+      "name": "White Slim Fit Casual Shirt - Urban",
+      "price": 1499,
+      "originalPrice": 2310,
+      "discountPercent": 35,
+      "rating": 3.9,
+      "ratingCount": 899,
+      "description": "White Slim Fit Casual Shirt - Urban. made with a comfortable feel and a finish suited to regular wear. Suitable for casual, work wear.",
+      "category": "Mens",
+      "subCategory": "Shirts",
+      "gender": "Mens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Blue",
+        "White",
+        "Green",
+        "Beige"
+      ],
+      "selectedColor": "White",
+      "material": "Cotton",
+      "occasion": [
+        "Casual",
+        "Work"
+      ],
+      "season": "Summer",
+      "stock": 43,
+      "image": "https://constant.myntassets.com/pwa/assets/img/3c637a0a-0cda-45a7-8ce8-5bb212d4b6411559216808935-Men-category-cards_02_shirts.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "White Slim Fit Casual Shirt - Urban"
+    },
+    {
+      "id": "19",
+      "sku": "FS-ME-0019",
+      "brand": "The Indian Garage Co.",
+      "name": "Blue Slim Fit Mid-Rise Jeans - Weekend",
+      "price": 499,
+      "originalPrice": 550,
+      "discountPercent": 10,
+      "rating": 4,
+      "ratingCount": 436,
+      "description": "Blue Slim Fit Mid-Rise Jeans - Weekend. an easy-to-pair wardrobe staple for casual and occasion styling. Suitable for casual, everyday wear.",
+      "category": "Mens",
+      "subCategory": "Jeans",
+      "gender": "Mens",
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "colors": [
+        "Blue",
+        "Black",
+        "Grey"
+      ],
+      "selectedColor": "Blue",
+      "material": "Denim",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "Winter",
+      "stock": 11,
+      "image": "https://constant.myntassets.com/pwa/assets/img/1f2ab0ea-e6a3-4efe-b248-cbec95a900161559216808913-Men-category-cards_04_jeans.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Blue Slim Fit Mid-Rise Jeans - Weekend"
+    },
+    {
+      "id": "20",
+      "sku": "FS-ME-0020",
+      "brand": "Peter England",
+      "name": "Olive Regular Fit Chinos - Smart",
+      "price": 1199,
+      "originalPrice": 1410,
+      "discountPercent": 15,
+      "rating": 4.1,
+      "ratingCount": 1574,
+      "description": "Olive Regular Fit Chinos - Smart. combining practical details with a clean, versatile look. Suitable for work, casual wear.",
+      "category": "Mens",
+      "subCategory": "Trousers",
+      "gender": "Mens",
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "colors": [
+        "Beige",
+        "Navy",
+        "Black",
+        "Olive"
+      ],
+      "selectedColor": "Olive",
+      "material": "Cotton Blend",
+      "occasion": [
+        "Work",
+        "Casual"
+      ],
+      "season": "All Season",
+      "stock": 12,
+      "image": "https://constant.myntassets.com/pwa/assets/img/f8262050-fe52-4390-98b8-21c634e09bae1559216808891-Men-category-cards_06_trousers.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Olive Regular Fit Chinos - Smart"
+    },
+    {
+      "id": "21",
+      "sku": "FS-ME-0021",
+      "brand": "HIGHLANDER",
+      "name": "Grey Low-Top Lace-Up Sneakers - Everyday",
+      "price": 1999,
+      "originalPrice": 2500,
+      "discountPercent": 20,
+      "rating": 4.2,
+      "ratingCount": 1488,
+      "description": "Grey Low-Top Lace-Up Sneakers - Everyday. designed for everyday comfort and easy styling. Suitable for casual, everyday wear.",
+      "category": "Mens",
+      "subCategory": "Casual Shoes",
+      "gender": "Mens",
+      "sizes": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "colors": [
+        "White",
+        "Black",
+        "Grey"
+      ],
+      "selectedColor": "Grey",
+      "material": "Synthetic",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 44,
+      "image": "https://constant.myntassets.com/pwa/assets/img/c05e6606-cd11-4d96-895c-b1b8defc2d871559216808925-Men-category-cards_03_casual_shoes.jpg",
+      "isFeatured": true,
+      "isActive": true,
+      "imageAlt": "Grey Low-Top Lace-Up Sneakers - Everyday"
+    },
+    {
+      "id": "22",
+      "sku": "FS-ME-0022",
+      "brand": "U.S. Polo Assn.",
+      "name": "Black Lightweight Zip-Front Jacket - Modern",
+      "price": 799,
+      "originalPrice": 1070,
+      "discountPercent": 25,
+      "rating": 4.3,
+      "ratingCount": 1101,
+      "description": "Black Lightweight Zip-Front Jacket - Modern. featuring a versatile silhouette for a contemporary wardrobe. Suitable for casual, winter wear.",
+      "category": "Mens",
+      "subCategory": "Jackets",
+      "gender": "Mens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "Navy",
+        "Olive"
+      ],
+      "selectedColor": "Black",
+      "material": "Polyester",
+      "occasion": [
+        "Casual",
+        "Winter"
+      ],
+      "season": "Summer",
+      "stock": 5,
+      "image": "https://assets.myntassets.com/w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/1ac6219d-54b8-484e-813b-c239bb9880141604906587091-44-Banner-ActiveWearStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Black Lightweight Zip-Front Jacket - Modern"
+    },
+    {
+      "id": "23",
+      "sku": "FS-ME-0023",
+      "brand": "Allen Solly",
+      "name": "Navy Cotton Regular Fit Shorts - Urban",
+      "price": 1499,
+      "originalPrice": 2140,
+      "discountPercent": 30,
+      "rating": 4.4,
+      "ratingCount": 1899,
+      "description": "Navy Cotton Regular Fit Shorts - Urban. made with a comfortable feel and a finish suited to regular wear. Suitable for casual, summer wear.",
+      "category": "Mens",
+      "subCategory": "Shorts",
+      "gender": "Mens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "Navy",
+        "Khaki"
+      ],
+      "selectedColor": "Navy",
+      "material": "Cotton",
+      "occasion": [
+        "Casual",
+        "Summer"
+      ],
+      "season": "Winter",
+      "stock": 68,
+      "image": "https://assets.myntassets.com/f_webp,w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/29baf945-9e5b-4f0e-bb05-0ce65c57f9c91604906586502-32-Essentials-Shorts.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Navy Cotton Regular Fit Shorts - Urban"
+    },
+    {
+      "id": "24",
+      "sku": "FS-ME-0024",
+      "brand": "WROGN",
+      "name": "Maroon Printed Straight Kurta - Weekend",
+      "price": 2499,
+      "originalPrice": 3840,
+      "discountPercent": 35,
+      "rating": 4.5,
+      "ratingCount": 529,
+      "description": "Maroon Printed Straight Kurta - Weekend. an easy-to-pair wardrobe staple for casual and occasion styling. Suitable for festive, traditional wear.",
+      "category": "Mens",
+      "subCategory": "Ethnic Wear",
+      "gender": "Mens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Blue",
+        "White",
+        "Maroon"
+      ],
+      "selectedColor": "Maroon",
+      "material": "Cotton",
+      "occasion": [
+        "Festive",
+        "Traditional"
+      ],
+      "season": "All Season",
+      "stock": 48,
+      "image": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/c22c8c4b-753a-4f90-8def-511d2ed6caf31604906586731-37-Essentials-EthnicWear.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Maroon Printed Straight Kurta - Weekend"
+    },
+    {
+      "id": "25",
+      "sku": "FS-ME-0025",
+      "brand": "U.S. Polo Assn.",
+      "name": "Black Cotton Graphic T-Shirt - Smart",
+      "price": 1199,
+      "originalPrice": 1330,
+      "discountPercent": 10,
+      "rating": 4.6,
+      "ratingCount": 340,
+      "description": "Black Cotton Graphic T-Shirt - Smart. combining practical details with a clean, versatile look. Suitable for casual, everyday wear.",
+      "category": "Mens",
+      "subCategory": "T-Shirts",
+      "gender": "Mens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Black",
+        "White",
+        "Navy",
+        "Olive"
+      ],
+      "selectedColor": "Black",
+      "material": "Cotton",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 70,
+      "image": "https://constant.myntassets.com/pwa/assets/img/b2d6cb61-2796-46ba-b813-bf723c8fc27e1559216808945-Men-category-cards_01_tshirts.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Black Cotton Graphic T-Shirt - Smart"
+    },
+    {
+      "id": "26",
+      "sku": "FS-ME-0026",
+      "brand": "Allen Solly",
+      "name": "White Slim Fit Casual Shirt - Everyday",
+      "price": 1999,
+      "originalPrice": 2350,
+      "discountPercent": 15,
+      "rating": 4.7,
+      "ratingCount": 1218,
+      "description": "White Slim Fit Casual Shirt - Everyday. designed for everyday comfort and easy styling. Suitable for casual, work wear.",
+      "category": "Mens",
+      "subCategory": "Shirts",
+      "gender": "Mens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Blue",
+        "White",
+        "Green",
+        "Beige"
+      ],
+      "selectedColor": "White",
+      "material": "Cotton",
+      "occasion": [
+        "Casual",
+        "Work"
+      ],
+      "season": "Summer",
+      "stock": 80,
+      "image": "https://constant.myntassets.com/pwa/assets/img/3c637a0a-0cda-45a7-8ce8-5bb212d4b6411559216808935-Men-category-cards_02_shirts.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "White Slim Fit Casual Shirt - Everyday"
+    },
+    {
+      "id": "27",
+      "sku": "FS-ME-0027",
+      "brand": "WROGN",
+      "name": "Grey Slim Fit Mid-Rise Jeans - Modern",
+      "price": 499,
+      "originalPrice": 620,
+      "discountPercent": 20,
+      "rating": 4.8,
+      "ratingCount": 1499,
+      "description": "Grey Slim Fit Mid-Rise Jeans - Modern. featuring a versatile silhouette for a contemporary wardrobe. Suitable for casual, everyday wear.",
+      "category": "Mens",
+      "subCategory": "Jeans",
+      "gender": "Mens",
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "colors": [
+        "Blue",
+        "Black",
+        "Grey"
+      ],
+      "selectedColor": "Grey",
+      "material": "Denim",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "Winter",
+      "stock": 73,
+      "image": "https://constant.myntassets.com/pwa/assets/img/1f2ab0ea-e6a3-4efe-b248-cbec95a900161559216808913-Men-category-cards_04_jeans.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Grey Slim Fit Mid-Rise Jeans - Modern"
+    },
+    {
+      "id": "28",
+      "sku": "FS-ME-0028",
+      "brand": "HERE&NOW",
+      "name": "Olive Regular Fit Chinos - Urban",
+      "price": 1499,
+      "originalPrice": 2000,
+      "discountPercent": 25,
+      "rating": 4.9,
+      "ratingCount": 805,
+      "description": "Olive Regular Fit Chinos - Urban. made with a comfortable feel and a finish suited to regular wear. Suitable for work, casual wear.",
+      "category": "Mens",
+      "subCategory": "Trousers",
+      "gender": "Mens",
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "colors": [
+        "Beige",
+        "Navy",
+        "Black",
+        "Olive"
+      ],
+      "selectedColor": "Olive",
+      "material": "Cotton Blend",
+      "occasion": [
+        "Work",
+        "Casual"
+      ],
+      "season": "All Season",
+      "stock": 8,
+      "image": "https://constant.myntassets.com/pwa/assets/img/f8262050-fe52-4390-98b8-21c634e09bae1559216808891-Men-category-cards_06_trousers.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Olive Regular Fit Chinos - Urban"
+    },
+    {
+      "id": "29",
+      "sku": "FS-ME-0029",
+      "brand": "Campus Sutra",
+      "name": "Black Low-Top Lace-Up Sneakers - Weekend",
+      "price": 2499,
+      "originalPrice": 3570,
+      "discountPercent": 30,
+      "rating": 3.6,
+      "ratingCount": 205,
+      "description": "Black Low-Top Lace-Up Sneakers - Weekend. an easy-to-pair wardrobe staple for casual and occasion styling. Suitable for casual, everyday wear.",
+      "category": "Mens",
+      "subCategory": "Casual Shoes",
+      "gender": "Mens",
+      "sizes": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "colors": [
+        "White",
+        "Black",
+        "Grey"
+      ],
+      "selectedColor": "Black",
+      "material": "Synthetic",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 84,
+      "image": "https://constant.myntassets.com/pwa/assets/img/c05e6606-cd11-4d96-895c-b1b8defc2d871559216808925-Men-category-cards_03_casual_shoes.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Black Low-Top Lace-Up Sneakers - Weekend"
+    },
+    {
+      "id": "30",
+      "sku": "FS-ME-0030",
+      "brand": "Roadster",
+      "name": "Olive Lightweight Zip-Front Jacket - Smart",
+      "price": 799,
+      "originalPrice": 1230,
+      "discountPercent": 35,
+      "rating": 3.7,
+      "ratingCount": 951,
+      "description": "Olive Lightweight Zip-Front Jacket - Smart. combining practical details with a clean, versatile look. Suitable for casual, winter wear.",
+      "category": "Mens",
+      "subCategory": "Jackets",
+      "gender": "Mens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "Navy",
+        "Olive"
+      ],
+      "selectedColor": "Olive",
+      "material": "Polyester",
+      "occasion": [
+        "Casual",
+        "Winter"
+      ],
+      "season": "Summer",
+      "stock": 37,
+      "image": "https://assets.myntassets.com/w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/1ac6219d-54b8-484e-813b-c239bb9880141604906587091-44-Banner-ActiveWearStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Olive Lightweight Zip-Front Jacket - Smart"
+    },
+    {
+      "id": "31",
+      "sku": "FS-ME-0031",
+      "brand": "Mast & Harbour",
+      "name": "Black Cotton Regular Fit Shorts - Everyday",
+      "price": 1999,
+      "originalPrice": 2220,
+      "discountPercent": 10,
+      "rating": 3.8,
+      "ratingCount": 344,
+      "description": "Black Cotton Regular Fit Shorts - Everyday. designed for everyday comfort and easy styling. Suitable for casual, summer wear.",
+      "category": "Mens",
+      "subCategory": "Shorts",
+      "gender": "Mens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "Navy",
+        "Khaki"
+      ],
+      "selectedColor": "Black",
+      "material": "Cotton",
+      "occasion": [
+        "Casual",
+        "Summer"
+      ],
+      "season": "Winter",
+      "stock": 29,
+      "image": "https://assets.myntassets.com/f_webp,w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/29baf945-9e5b-4f0e-bb05-0ce65c57f9c91604906586502-32-Essentials-Shorts.jpg",
+      "isFeatured": true,
+      "isActive": true,
+      "imageAlt": "Black Cotton Regular Fit Shorts - Everyday"
+    },
+    {
+      "id": "32",
+      "sku": "FS-ME-0032",
+      "brand": "The Indian Garage Co.",
+      "name": "White Printed Straight Kurta - Modern",
+      "price": 499,
+      "originalPrice": 590,
+      "discountPercent": 15,
+      "rating": 3.9,
+      "ratingCount": 431,
+      "description": "White Printed Straight Kurta - Modern. featuring a versatile silhouette for a contemporary wardrobe. Suitable for festive, traditional wear.",
+      "category": "Mens",
+      "subCategory": "Ethnic Wear",
+      "gender": "Mens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Blue",
+        "White",
+        "Maroon"
+      ],
+      "selectedColor": "White",
+      "material": "Cotton",
+      "occasion": [
+        "Festive",
+        "Traditional"
+      ],
+      "season": "All Season",
+      "stock": 48,
+      "image": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/c22c8c4b-753a-4f90-8def-511d2ed6caf31604906586731-37-Essentials-EthnicWear.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "White Printed Straight Kurta - Modern"
+    },
+    {
+      "id": "33",
+      "sku": "FS-ME-0033",
+      "brand": "Roadster",
+      "name": "Black Cotton Graphic T-Shirt - Urban",
+      "price": 1199,
+      "originalPrice": 1500,
+      "discountPercent": 20,
+      "rating": 4,
+      "ratingCount": 1156,
+      "description": "Black Cotton Graphic T-Shirt - Urban. made with a comfortable feel and a finish suited to regular wear. Suitable for casual, everyday wear.",
+      "category": "Mens",
+      "subCategory": "T-Shirts",
+      "gender": "Mens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Black",
+        "White",
+        "Navy",
+        "Olive"
+      ],
+      "selectedColor": "Black",
+      "material": "Cotton",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 58,
+      "image": "https://constant.myntassets.com/pwa/assets/img/b2d6cb61-2796-46ba-b813-bf723c8fc27e1559216808945-Men-category-cards_01_tshirts.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Black Cotton Graphic T-Shirt - Urban"
+    },
+    {
+      "id": "34",
+      "sku": "FS-ME-0034",
+      "brand": "Mast & Harbour",
+      "name": "White Slim Fit Casual Shirt - Weekend",
+      "price": 2499,
+      "originalPrice": 3330,
+      "discountPercent": 25,
+      "rating": 4.1,
+      "ratingCount": 1512,
+      "description": "White Slim Fit Casual Shirt - Weekend. an easy-to-pair wardrobe staple for casual and occasion styling. Suitable for casual, work wear.",
+      "category": "Mens",
+      "subCategory": "Shirts",
+      "gender": "Mens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Blue",
+        "White",
+        "Green",
+        "Beige"
+      ],
+      "selectedColor": "White",
+      "material": "Cotton",
+      "occasion": [
+        "Casual",
+        "Work"
+      ],
+      "season": "Summer",
+      "stock": 20,
+      "image": "https://constant.myntassets.com/pwa/assets/img/3c637a0a-0cda-45a7-8ce8-5bb212d4b6411559216808935-Men-category-cards_02_shirts.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "White Slim Fit Casual Shirt - Weekend"
+    },
+    {
+      "id": "35",
+      "sku": "FS-ME-0035",
+      "brand": "The Indian Garage Co.",
+      "name": "Black Slim Fit Mid-Rise Jeans - Smart",
+      "price": 799,
+      "originalPrice": 1140,
+      "discountPercent": 30,
+      "rating": 4.2,
+      "ratingCount": 1534,
+      "description": "Black Slim Fit Mid-Rise Jeans - Smart. combining practical details with a clean, versatile look. Suitable for casual, everyday wear.",
+      "category": "Mens",
+      "subCategory": "Jeans",
+      "gender": "Mens",
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "colors": [
+        "Blue",
+        "Black",
+        "Grey"
+      ],
+      "selectedColor": "Black",
+      "material": "Denim",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "Winter",
+      "stock": 45,
+      "image": "https://constant.myntassets.com/pwa/assets/img/1f2ab0ea-e6a3-4efe-b248-cbec95a900161559216808913-Men-category-cards_04_jeans.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Black Slim Fit Mid-Rise Jeans - Smart"
+    },
+    {
+      "id": "36",
+      "sku": "FS-ME-0036",
+      "brand": "Peter England",
+      "name": "Olive Regular Fit Chinos - Everyday",
+      "price": 1499,
+      "originalPrice": 2310,
+      "discountPercent": 35,
+      "rating": 4.3,
+      "ratingCount": 876,
+      "description": "Olive Regular Fit Chinos - Everyday. designed for everyday comfort and easy styling. Suitable for work, casual wear.",
+      "category": "Mens",
+      "subCategory": "Trousers",
+      "gender": "Mens",
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "colors": [
+        "Beige",
+        "Navy",
+        "Black",
+        "Olive"
+      ],
+      "selectedColor": "Olive",
+      "material": "Cotton Blend",
+      "occasion": [
+        "Work",
+        "Casual"
+      ],
+      "season": "All Season",
+      "stock": 85,
+      "image": "https://constant.myntassets.com/pwa/assets/img/f8262050-fe52-4390-98b8-21c634e09bae1559216808891-Men-category-cards_06_trousers.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Olive Regular Fit Chinos - Everyday"
+    },
+    {
+      "id": "37",
+      "sku": "FS-ME-0037",
+      "brand": "HIGHLANDER",
+      "name": "White Low-Top Lace-Up Sneakers - Modern",
+      "price": 499,
+      "originalPrice": 550,
+      "discountPercent": 10,
+      "rating": 4.4,
+      "ratingCount": 1111,
+      "description": "White Low-Top Lace-Up Sneakers - Modern. featuring a versatile silhouette for a contemporary wardrobe. Suitable for casual, everyday wear.",
+      "category": "Mens",
+      "subCategory": "Casual Shoes",
+      "gender": "Mens",
+      "sizes": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "colors": [
+        "White",
+        "Black",
+        "Grey"
+      ],
+      "selectedColor": "White",
+      "material": "Synthetic",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 82,
+      "image": "https://constant.myntassets.com/pwa/assets/img/c05e6606-cd11-4d96-895c-b1b8defc2d871559216808925-Men-category-cards_03_casual_shoes.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "White Low-Top Lace-Up Sneakers - Modern"
+    },
+    {
+      "id": "38",
+      "sku": "FS-ME-0038",
+      "brand": "U.S. Polo Assn.",
+      "name": "Navy Lightweight Zip-Front Jacket - Urban",
+      "price": 1199,
+      "originalPrice": 1410,
+      "discountPercent": 15,
+      "rating": 4.5,
+      "ratingCount": 310,
+      "description": "Navy Lightweight Zip-Front Jacket - Urban. made with a comfortable feel and a finish suited to regular wear. Suitable for casual, winter wear.",
+      "category": "Mens",
+      "subCategory": "Jackets",
+      "gender": "Mens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "Navy",
+        "Olive"
+      ],
+      "selectedColor": "Navy",
+      "material": "Polyester",
+      "occasion": [
+        "Casual",
+        "Winter"
+      ],
+      "season": "Summer",
+      "stock": 77,
+      "image": "https://assets.myntassets.com/w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/1ac6219d-54b8-484e-813b-c239bb9880141604906587091-44-Banner-ActiveWearStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Navy Lightweight Zip-Front Jacket - Urban"
+    },
+    {
+      "id": "39",
+      "sku": "FS-ME-0039",
+      "brand": "Allen Solly",
+      "name": "Khaki Cotton Regular Fit Shorts - Weekend",
+      "price": 1999,
+      "originalPrice": 2500,
+      "discountPercent": 20,
+      "rating": 4.6,
+      "ratingCount": 718,
+      "description": "Khaki Cotton Regular Fit Shorts - Weekend. an easy-to-pair wardrobe staple for casual and occasion styling. Suitable for casual, summer wear.",
+      "category": "Mens",
+      "subCategory": "Shorts",
+      "gender": "Mens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "Navy",
+        "Khaki"
+      ],
+      "selectedColor": "Khaki",
+      "material": "Cotton",
+      "occasion": [
+        "Casual",
+        "Summer"
+      ],
+      "season": "Winter",
+      "stock": 68,
+      "image": "https://assets.myntassets.com/f_webp,w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/29baf945-9e5b-4f0e-bb05-0ce65c57f9c91604906586502-32-Essentials-Shorts.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Khaki Cotton Regular Fit Shorts - Weekend"
+    },
+    {
+      "id": "40",
+      "sku": "FS-ME-0040",
+      "brand": "WROGN",
+      "name": "Blue Printed Straight Kurta - Smart",
+      "price": 799,
+      "originalPrice": 1070,
+      "discountPercent": 25,
+      "rating": 4.7,
+      "ratingCount": 1020,
+      "description": "Blue Printed Straight Kurta - Smart. combining practical details with a clean, versatile look. Suitable for festive, traditional wear.",
+      "category": "Mens",
+      "subCategory": "Ethnic Wear",
+      "gender": "Mens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Blue",
+        "White",
+        "Maroon"
+      ],
+      "selectedColor": "Blue",
+      "material": "Cotton",
+      "occasion": [
+        "Festive",
+        "Traditional"
+      ],
+      "season": "All Season",
+      "stock": 20,
+      "image": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/c22c8c4b-753a-4f90-8def-511d2ed6caf31604906586731-37-Essentials-EthnicWear.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Blue Printed Straight Kurta - Smart"
+    },
+    {
+      "id": "41",
+      "sku": "FS-WO-0041",
+      "brand": "Tokyo Talkies",
+      "name": "Black Printed Relaxed-Fit Top - Everyday",
+      "price": 399,
+      "originalPrice": 440,
+      "discountPercent": 10,
+      "rating": 3.6,
+      "ratingCount": 1911,
+      "description": "Black Printed Relaxed-Fit Top - Everyday. designed for everyday comfort and easy styling. Suitable for casual, everyday wear.",
+      "category": "Womens",
+      "subCategory": "Tops",
+      "gender": "Womens",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "White",
+        "Pink",
+        "Blue"
+      ],
+      "selectedColor": "Black",
+      "material": "Viscose",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 48,
+      "image": "https://constant.myntassets.com/pwa/assets/img/a876ce8c-5b1d-4b87-a5cd-626f20b8c1171559216916411-women-category-cards_03_tops.jpg",
+      "isFeatured": true,
+      "isActive": true,
+      "imageAlt": "Black Printed Relaxed-Fit Top - Everyday"
+    },
+    {
+      "id": "42",
+      "sku": "FS-WO-0042",
+      "brand": "KALINI",
+      "name": "Green Embroidered Straight Kurta - Modern",
+      "price": 999,
+      "originalPrice": 1180,
+      "discountPercent": 15,
+      "rating": 3.7,
+      "ratingCount": 1123,
+      "description": "Green Embroidered Straight Kurta - Modern. featuring a versatile silhouette for a contemporary wardrobe. Suitable for festive, traditional wear.",
+      "category": "Womens",
+      "subCategory": "Kurtas",
+      "gender": "Womens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Blue",
+        "Green",
+        "Maroon",
+        "Yellow"
+      ],
+      "selectedColor": "Green",
+      "material": "Cotton",
+      "occasion": [
+        "Festive",
+        "Traditional"
+      ],
+      "season": "Summer",
+      "stock": 81,
+      "image": "https://constant.myntassets.com/pwa/assets/img/4d76fbbe-d72b-4df3-86f9-59e7152b66b51559216916400-women-category-cards_04_kurta_Sets.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Green Embroidered Straight Kurta - Modern"
+    },
+    {
+      "id": "43",
+      "sku": "FS-WO-0043",
+      "brand": "Harpa",
+      "name": "Black Floral Fit-and-Flare Dress - Urban",
+      "price": 1799,
+      "originalPrice": 2250,
+      "discountPercent": 20,
+      "rating": 3.8,
+      "ratingCount": 2299,
+      "description": "Black Floral Fit-and-Flare Dress - Urban. made with a comfortable feel and a finish suited to regular wear. Suitable for party, casual wear.",
+      "category": "Womens",
+      "subCategory": "Dresses",
+      "gender": "Womens",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Pink",
+        "Blue",
+        "Black"
+      ],
+      "selectedColor": "Black",
+      "material": "Polyester",
+      "occasion": [
+        "Party",
+        "Casual"
+      ],
+      "season": "Winter",
+      "stock": 28,
+      "image": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/2ab2f5b3-441a-430c-a605-2ac9d06007c01604906586315-28-Essentials-Dresses.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Black Floral Fit-and-Flare Dress - Urban"
+    },
+    {
+      "id": "44",
+      "sku": "FS-WO-0044",
+      "brand": "Libas",
+      "name": "Blue High-Rise Straight Jeans - Weekend",
+      "price": 699,
+      "originalPrice": 930,
+      "discountPercent": 25,
+      "rating": 3.9,
+      "ratingCount": 1346,
+      "description": "Blue High-Rise Straight Jeans - Weekend. an easy-to-pair wardrobe staple for casual and occasion styling. Suitable for casual, everyday wear.",
+      "category": "Womens",
+      "subCategory": "Jeans",
+      "gender": "Womens",
+      "sizes": [
+        "26",
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "colors": [
+        "Blue",
+        "Black",
+        "Grey"
+      ],
+      "selectedColor": "Blue",
+      "material": "Denim",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 7,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/cd843509-16fe-4437-a814-90f3eea6bb4b1604906586922-41-Banner-AllOrganic.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Blue High-Rise Straight Jeans - Weekend"
+    },
+    {
+      "id": "45",
+      "sku": "FS-WO-0045",
+      "brand": "Anouk",
+      "name": "White Cotton Round-Neck T-Shirt - Smart",
+      "price": 1299,
+      "originalPrice": 1860,
+      "discountPercent": 30,
+      "rating": 4,
+      "ratingCount": 956,
+      "description": "White Cotton Round-Neck T-Shirt - Smart. combining practical details with a clean, versatile look. Suitable for casual, everyday wear.",
+      "category": "Womens",
+      "subCategory": "T-Shirts",
+      "gender": "Womens",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "White",
+        "Black",
+        "Lavender",
+        "Green"
+      ],
+      "selectedColor": "White",
+      "material": "Cotton",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 4,
+      "image": "https://constant.myntassets.com/pwa/assets/img/3fd040fc-431d-4060-9469-f0c11b7329121559216916380-women-category-cards_06_tshirts.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "White Cotton Round-Neck T-Shirt - Smart"
+    },
+    {
+      "id": "46",
+      "sku": "FS-WO-0046",
+      "brand": "DressBerry",
+      "name": "Beige Structured Everyday Handbag - Everyday",
+      "price": 2299,
+      "originalPrice": 3540,
+      "discountPercent": 35,
+      "rating": 4.1,
+      "ratingCount": 1310,
+      "description": "Beige Structured Everyday Handbag - Everyday. designed for everyday comfort and easy styling. Suitable for work, casual wear.",
+      "category": "Womens",
+      "subCategory": "Handbags",
+      "gender": "Womens",
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Tan",
+        "Black",
+        "Beige"
+      ],
+      "selectedColor": "Beige",
+      "material": "Synthetic",
+      "occasion": [
+        "Work",
+        "Casual"
+      ],
+      "season": "Summer",
+      "stock": 51,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/d878e27a-f64d-45c9-bd9b-ee257b49894f1604906586980-42-Banner-EssentialStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Beige Structured Everyday Handbag - Everyday"
+    },
+    {
+      "id": "47",
+      "sku": "FS-WO-0047",
+      "brand": "MANGO",
+      "name": "Pink Printed Kurta Set - Modern",
+      "price": 999,
+      "originalPrice": 1110,
+      "discountPercent": 10,
+      "rating": 4.2,
+      "ratingCount": 1114,
+      "description": "Pink Printed Kurta Set - Modern. featuring a versatile silhouette for a contemporary wardrobe. Suitable for festive, traditional wear.",
+      "category": "Womens",
+      "subCategory": "Ethnic Wear",
+      "gender": "Womens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Pink",
+        "Blue",
+        "Green"
+      ],
+      "selectedColor": "Pink",
+      "material": "Cotton Blend",
+      "occasion": [
+        "Festive",
+        "Traditional"
+      ],
+      "season": "Winter",
+      "stock": 8,
+      "image": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/c22c8c4b-753a-4f90-8def-511d2ed6caf31604906586731-37-Essentials-EthnicWear.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Pink Printed Kurta Set - Modern"
+    },
+    {
+      "id": "48",
+      "sku": "FS-WO-0048",
+      "brand": "SASSAFRAS",
+      "name": "Black Comfortable Flat Sandals - Urban",
+      "price": 1799,
+      "originalPrice": 2120,
+      "discountPercent": 15,
+      "rating": 4.3,
+      "ratingCount": 882,
+      "description": "Black Comfortable Flat Sandals - Urban. made with a comfortable feel and a finish suited to regular wear. Suitable for casual, everyday wear.",
+      "category": "Womens",
+      "subCategory": "Footwear",
+      "gender": "Womens",
+      "sizes": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "colors": [
+        "Tan",
+        "Black",
+        "Gold"
+      ],
+      "selectedColor": "Black",
+      "material": "Synthetic",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 72,
+      "image": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/33368b8b-8702-4108-96a9-b8fa5b7ed36f1604906586455-31-Essentials-FlipFlop_sandals.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Black Comfortable Flat Sandals - Urban"
+    },
+    {
+      "id": "49",
+      "sku": "FS-WO-0049",
+      "brand": "DressBerry",
+      "name": "Black Printed Relaxed-Fit Top - Weekend",
+      "price": 399,
+      "originalPrice": 500,
+      "discountPercent": 20,
+      "rating": 4.4,
+      "ratingCount": 1306,
+      "description": "Black Printed Relaxed-Fit Top - Weekend. an easy-to-pair wardrobe staple for casual and occasion styling. Suitable for casual, everyday wear.",
+      "category": "Womens",
+      "subCategory": "Tops",
+      "gender": "Womens",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "White",
+        "Pink",
+        "Blue"
+      ],
+      "selectedColor": "Black",
+      "material": "Viscose",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 27,
+      "image": "https://constant.myntassets.com/pwa/assets/img/a876ce8c-5b1d-4b87-a5cd-626f20b8c1171559216916411-women-category-cards_03_tops.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Black Printed Relaxed-Fit Top - Weekend"
+    },
+    {
+      "id": "50",
+      "sku": "FS-WO-0050",
+      "brand": "MANGO",
+      "name": "Green Embroidered Straight Kurta - Smart",
+      "price": 1299,
+      "originalPrice": 1730,
+      "discountPercent": 25,
+      "rating": 4.5,
+      "ratingCount": 2062,
+      "description": "Green Embroidered Straight Kurta - Smart. combining practical details with a clean, versatile look. Suitable for festive, traditional wear.",
+      "category": "Womens",
+      "subCategory": "Kurtas",
+      "gender": "Womens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Blue",
+        "Green",
+        "Maroon",
+        "Yellow"
+      ],
+      "selectedColor": "Green",
+      "material": "Cotton",
+      "occasion": [
+        "Festive",
+        "Traditional"
+      ],
+      "season": "Summer",
+      "stock": 50,
+      "image": "https://constant.myntassets.com/pwa/assets/img/4d76fbbe-d72b-4df3-86f9-59e7152b66b51559216916400-women-category-cards_04_kurta_Sets.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Green Embroidered Straight Kurta - Smart"
+    },
+    {
+      "id": "51",
+      "sku": "FS-WO-0051",
+      "brand": "SASSAFRAS",
+      "name": "Blue Floral Fit-and-Flare Dress - Everyday",
+      "price": 2299,
+      "originalPrice": 3280,
+      "discountPercent": 30,
+      "rating": 4.6,
+      "ratingCount": 1897,
+      "description": "Blue Floral Fit-and-Flare Dress - Everyday. designed for everyday comfort and easy styling. Suitable for party, casual wear.",
+      "category": "Womens",
+      "subCategory": "Dresses",
+      "gender": "Womens",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Pink",
+        "Blue",
+        "Black"
+      ],
+      "selectedColor": "Blue",
+      "material": "Polyester",
+      "occasion": [
+        "Party",
+        "Casual"
+      ],
+      "season": "Winter",
+      "stock": 18,
+      "image": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/2ab2f5b3-441a-430c-a605-2ac9d06007c01604906586315-28-Essentials-Dresses.jpg",
+      "isFeatured": true,
+      "isActive": true,
+      "imageAlt": "Blue Floral Fit-and-Flare Dress - Everyday"
+    },
+    {
+      "id": "52",
+      "sku": "FS-WO-0052",
+      "brand": "Biba",
+      "name": "Grey High-Rise Straight Jeans - Modern",
+      "price": 699,
+      "originalPrice": 1080,
+      "discountPercent": 35,
+      "rating": 4.7,
+      "ratingCount": 1102,
+      "description": "Grey High-Rise Straight Jeans - Modern. featuring a versatile silhouette for a contemporary wardrobe. Suitable for casual, everyday wear.",
+      "category": "Womens",
+      "subCategory": "Jeans",
+      "gender": "Womens",
+      "sizes": [
+        "26",
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "colors": [
+        "Blue",
+        "Black",
+        "Grey"
+      ],
+      "selectedColor": "Grey",
+      "material": "Denim",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 17,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/cd843509-16fe-4437-a814-90f3eea6bb4b1604906586922-41-Banner-AllOrganic.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Grey High-Rise Straight Jeans - Modern"
+    },
+    {
+      "id": "53",
+      "sku": "FS-WO-0053",
+      "brand": "Vero Moda",
+      "name": "White Cotton Round-Neck T-Shirt - Urban",
+      "price": 1799,
+      "originalPrice": 2000,
+      "discountPercent": 10,
+      "rating": 4.8,
+      "ratingCount": 1028,
+      "description": "White Cotton Round-Neck T-Shirt - Urban. made with a comfortable feel and a finish suited to regular wear. Suitable for casual, everyday wear.",
+      "category": "Womens",
+      "subCategory": "T-Shirts",
+      "gender": "Womens",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "White",
+        "Black",
+        "Lavender",
+        "Green"
+      ],
+      "selectedColor": "White",
+      "material": "Cotton",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 71,
+      "image": "https://constant.myntassets.com/pwa/assets/img/3fd040fc-431d-4060-9469-f0c11b7329121559216916380-women-category-cards_06_tshirts.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "White Cotton Round-Neck T-Shirt - Urban"
+    },
+    {
+      "id": "54",
+      "sku": "FS-WO-0054",
+      "brand": "Tokyo Talkies",
+      "name": "Black Structured Everyday Handbag - Weekend",
+      "price": 399,
+      "originalPrice": 470,
+      "discountPercent": 15,
+      "rating": 4.9,
+      "ratingCount": 2225,
+      "description": "Black Structured Everyday Handbag - Weekend. an easy-to-pair wardrobe staple for casual and occasion styling. Suitable for work, casual wear.",
+      "category": "Womens",
+      "subCategory": "Handbags",
+      "gender": "Womens",
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Tan",
+        "Black",
+        "Beige"
+      ],
+      "selectedColor": "Black",
+      "material": "Synthetic",
+      "occasion": [
+        "Work",
+        "Casual"
+      ],
+      "season": "Summer",
+      "stock": 33,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/d878e27a-f64d-45c9-bd9b-ee257b49894f1604906586980-42-Banner-EssentialStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Black Structured Everyday Handbag - Weekend"
+    },
+    {
+      "id": "55",
+      "sku": "FS-WO-0055",
+      "brand": "KALINI",
+      "name": "Green Printed Kurta Set - Smart",
+      "price": 999,
+      "originalPrice": 1250,
+      "discountPercent": 20,
+      "rating": 3.6,
+      "ratingCount": 2412,
+      "description": "Green Printed Kurta Set - Smart. combining practical details with a clean, versatile look. Suitable for festive, traditional wear.",
+      "category": "Womens",
+      "subCategory": "Ethnic Wear",
+      "gender": "Womens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Pink",
+        "Blue",
+        "Green"
+      ],
+      "selectedColor": "Green",
+      "material": "Cotton Blend",
+      "occasion": [
+        "Festive",
+        "Traditional"
+      ],
+      "season": "Winter",
+      "stock": 54,
+      "image": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/c22c8c4b-753a-4f90-8def-511d2ed6caf31604906586731-37-Essentials-EthnicWear.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Green Printed Kurta Set - Smart"
+    },
+    {
+      "id": "56",
+      "sku": "FS-WO-0056",
+      "brand": "Harpa",
+      "name": "Tan Comfortable Flat Sandals - Everyday",
+      "price": 2299,
+      "originalPrice": 3070,
+      "discountPercent": 25,
+      "rating": 3.7,
+      "ratingCount": 2408,
+      "description": "Tan Comfortable Flat Sandals - Everyday. designed for everyday comfort and easy styling. Suitable for casual, everyday wear.",
+      "category": "Womens",
+      "subCategory": "Footwear",
+      "gender": "Womens",
+      "sizes": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "colors": [
+        "Tan",
+        "Black",
+        "Gold"
+      ],
+      "selectedColor": "Tan",
+      "material": "Synthetic",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 51,
+      "image": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/33368b8b-8702-4108-96a9-b8fa5b7ed36f1604906586455-31-Essentials-FlipFlop_sandals.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Tan Comfortable Flat Sandals - Everyday"
+    },
+    {
+      "id": "57",
+      "sku": "FS-WO-0057",
+      "brand": "Tokyo Talkies",
+      "name": "Black Printed Relaxed-Fit Top - Modern",
+      "price": 699,
+      "originalPrice": 1000,
+      "discountPercent": 30,
+      "rating": 3.8,
+      "ratingCount": 1500,
+      "description": "Black Printed Relaxed-Fit Top - Modern. featuring a versatile silhouette for a contemporary wardrobe. Suitable for casual, everyday wear.",
+      "category": "Womens",
+      "subCategory": "Tops",
+      "gender": "Womens",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "White",
+        "Pink",
+        "Blue"
+      ],
+      "selectedColor": "Black",
+      "material": "Viscose",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 28,
+      "image": "https://constant.myntassets.com/pwa/assets/img/a876ce8c-5b1d-4b87-a5cd-626f20b8c1171559216916411-women-category-cards_03_tops.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Black Printed Relaxed-Fit Top - Modern"
+    },
+    {
+      "id": "58",
+      "sku": "FS-WO-0058",
+      "brand": "KALINI",
+      "name": "Green Embroidered Straight Kurta - Urban",
+      "price": 1299,
+      "originalPrice": 2000,
+      "discountPercent": 35,
+      "rating": 3.9,
+      "ratingCount": 584,
+      "description": "Green Embroidered Straight Kurta - Urban. made with a comfortable feel and a finish suited to regular wear. Suitable for festive, traditional wear.",
+      "category": "Womens",
+      "subCategory": "Kurtas",
+      "gender": "Womens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Blue",
+        "Green",
+        "Maroon",
+        "Yellow"
+      ],
+      "selectedColor": "Green",
+      "material": "Cotton",
+      "occasion": [
+        "Festive",
+        "Traditional"
+      ],
+      "season": "Summer",
+      "stock": 65,
+      "image": "https://constant.myntassets.com/pwa/assets/img/4d76fbbe-d72b-4df3-86f9-59e7152b66b51559216916400-women-category-cards_04_kurta_Sets.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Green Embroidered Straight Kurta - Urban"
+    },
+    {
+      "id": "59",
+      "sku": "FS-WO-0059",
+      "brand": "Harpa",
+      "name": "Pink Floral Fit-and-Flare Dress - Weekend",
+      "price": 399,
+      "originalPrice": 440,
+      "discountPercent": 10,
+      "rating": 4,
+      "ratingCount": 2039,
+      "description": "Pink Floral Fit-and-Flare Dress - Weekend. an easy-to-pair wardrobe staple for casual and occasion styling. Suitable for party, casual wear.",
+      "category": "Womens",
+      "subCategory": "Dresses",
+      "gender": "Womens",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Pink",
+        "Blue",
+        "Black"
+      ],
+      "selectedColor": "Pink",
+      "material": "Polyester",
+      "occasion": [
+        "Party",
+        "Casual"
+      ],
+      "season": "Winter",
+      "stock": 11,
+      "image": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/2ab2f5b3-441a-430c-a605-2ac9d06007c01604906586315-28-Essentials-Dresses.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Pink Floral Fit-and-Flare Dress - Weekend"
+    },
+    {
+      "id": "60",
+      "sku": "FS-WO-0060",
+      "brand": "Libas",
+      "name": "Black High-Rise Straight Jeans - Smart",
+      "price": 999,
+      "originalPrice": 1180,
+      "discountPercent": 15,
+      "rating": 4.1,
+      "ratingCount": 210,
+      "description": "Black High-Rise Straight Jeans - Smart. combining practical details with a clean, versatile look. Suitable for casual, everyday wear.",
+      "category": "Womens",
+      "subCategory": "Jeans",
+      "gender": "Womens",
+      "sizes": [
+        "26",
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "colors": [
+        "Blue",
+        "Black",
+        "Grey"
+      ],
+      "selectedColor": "Black",
+      "material": "Denim",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 14,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/cd843509-16fe-4437-a814-90f3eea6bb4b1604906586922-41-Banner-AllOrganic.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Black High-Rise Straight Jeans - Smart"
+    },
+    {
+      "id": "61",
+      "sku": "FS-WO-0061",
+      "brand": "Anouk",
+      "name": "White Cotton Round-Neck T-Shirt - Everyday",
+      "price": 1799,
+      "originalPrice": 2250,
+      "discountPercent": 20,
+      "rating": 4.2,
+      "ratingCount": 644,
+      "description": "White Cotton Round-Neck T-Shirt - Everyday. designed for everyday comfort and easy styling. Suitable for casual, everyday wear.",
+      "category": "Womens",
+      "subCategory": "T-Shirts",
+      "gender": "Womens",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "White",
+        "Black",
+        "Lavender",
+        "Green"
+      ],
+      "selectedColor": "White",
+      "material": "Cotton",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 80,
+      "image": "https://constant.myntassets.com/pwa/assets/img/3fd040fc-431d-4060-9469-f0c11b7329121559216916380-women-category-cards_06_tshirts.jpg",
+      "isFeatured": true,
+      "isActive": true,
+      "imageAlt": "White Cotton Round-Neck T-Shirt - Everyday"
+    },
+    {
+      "id": "62",
+      "sku": "FS-WO-0062",
+      "brand": "DressBerry",
+      "name": "Tan Structured Everyday Handbag - Modern",
+      "price": 699,
+      "originalPrice": 930,
+      "discountPercent": 25,
+      "rating": 4.3,
+      "ratingCount": 673,
+      "description": "Tan Structured Everyday Handbag - Modern. featuring a versatile silhouette for a contemporary wardrobe. Suitable for work, casual wear.",
+      "category": "Womens",
+      "subCategory": "Handbags",
+      "gender": "Womens",
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Tan",
+        "Black",
+        "Beige"
+      ],
+      "selectedColor": "Tan",
+      "material": "Synthetic",
+      "occasion": [
+        "Work",
+        "Casual"
+      ],
+      "season": "Summer",
+      "stock": 54,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/d878e27a-f64d-45c9-bd9b-ee257b49894f1604906586980-42-Banner-EssentialStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Tan Structured Everyday Handbag - Modern"
+    },
+    {
+      "id": "63",
+      "sku": "FS-WO-0063",
+      "brand": "MANGO",
+      "name": "Blue Printed Kurta Set - Urban",
+      "price": 1299,
+      "originalPrice": 1860,
+      "discountPercent": 30,
+      "rating": 4.4,
+      "ratingCount": 278,
+      "description": "Blue Printed Kurta Set - Urban. made with a comfortable feel and a finish suited to regular wear. Suitable for festive, traditional wear.",
+      "category": "Womens",
+      "subCategory": "Ethnic Wear",
+      "gender": "Womens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Pink",
+        "Blue",
+        "Green"
+      ],
+      "selectedColor": "Blue",
+      "material": "Cotton Blend",
+      "occasion": [
+        "Festive",
+        "Traditional"
+      ],
+      "season": "Winter",
+      "stock": 49,
+      "image": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/c22c8c4b-753a-4f90-8def-511d2ed6caf31604906586731-37-Essentials-EthnicWear.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Blue Printed Kurta Set - Urban"
+    },
+    {
+      "id": "64",
+      "sku": "FS-WO-0064",
+      "brand": "SASSAFRAS",
+      "name": "Gold Comfortable Flat Sandals - Weekend",
+      "price": 2299,
+      "originalPrice": 3540,
+      "discountPercent": 35,
+      "rating": 4.5,
+      "ratingCount": 1581,
+      "description": "Gold Comfortable Flat Sandals - Weekend. an easy-to-pair wardrobe staple for casual and occasion styling. Suitable for casual, everyday wear.",
+      "category": "Womens",
+      "subCategory": "Footwear",
+      "gender": "Womens",
+      "sizes": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "colors": [
+        "Tan",
+        "Black",
+        "Gold"
+      ],
+      "selectedColor": "Gold",
+      "material": "Synthetic",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 76,
+      "image": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/33368b8b-8702-4108-96a9-b8fa5b7ed36f1604906586455-31-Essentials-FlipFlop_sandals.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Gold Comfortable Flat Sandals - Weekend"
+    },
+    {
+      "id": "65",
+      "sku": "FS-WO-0065",
+      "brand": "DressBerry",
+      "name": "Black Printed Relaxed-Fit Top - Smart",
+      "price": 999,
+      "originalPrice": 1110,
+      "discountPercent": 10,
+      "rating": 4.6,
+      "ratingCount": 1935,
+      "description": "Black Printed Relaxed-Fit Top - Smart. combining practical details with a clean, versatile look. Suitable for casual, everyday wear.",
+      "category": "Womens",
+      "subCategory": "Tops",
+      "gender": "Womens",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "White",
+        "Pink",
+        "Blue"
+      ],
+      "selectedColor": "Black",
+      "material": "Viscose",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 67,
+      "image": "https://constant.myntassets.com/pwa/assets/img/a876ce8c-5b1d-4b87-a5cd-626f20b8c1171559216916411-women-category-cards_03_tops.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Black Printed Relaxed-Fit Top - Smart"
+    },
+    {
+      "id": "66",
+      "sku": "FS-WO-0066",
+      "brand": "MANGO",
+      "name": "Green Embroidered Straight Kurta - Everyday",
+      "price": 1799,
+      "originalPrice": 2120,
+      "discountPercent": 15,
+      "rating": 4.7,
+      "ratingCount": 1047,
+      "description": "Green Embroidered Straight Kurta - Everyday. designed for everyday comfort and easy styling. Suitable for festive, traditional wear.",
+      "category": "Womens",
+      "subCategory": "Kurtas",
+      "gender": "Womens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Blue",
+        "Green",
+        "Maroon",
+        "Yellow"
+      ],
+      "selectedColor": "Green",
+      "material": "Cotton",
+      "occasion": [
+        "Festive",
+        "Traditional"
+      ],
+      "season": "Summer",
+      "stock": 70,
+      "image": "https://constant.myntassets.com/pwa/assets/img/4d76fbbe-d72b-4df3-86f9-59e7152b66b51559216916400-women-category-cards_04_kurta_Sets.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Green Embroidered Straight Kurta - Everyday"
+    },
+    {
+      "id": "67",
+      "sku": "FS-WO-0067",
+      "brand": "SASSAFRAS",
+      "name": "Black Floral Fit-and-Flare Dress - Modern",
+      "price": 399,
+      "originalPrice": 500,
+      "discountPercent": 20,
+      "rating": 4.8,
+      "ratingCount": 65,
+      "description": "Black Floral Fit-and-Flare Dress - Modern. featuring a versatile silhouette for a contemporary wardrobe. Suitable for party, casual wear.",
+      "category": "Womens",
+      "subCategory": "Dresses",
+      "gender": "Womens",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Pink",
+        "Blue",
+        "Black"
+      ],
+      "selectedColor": "Black",
+      "material": "Polyester",
+      "occasion": [
+        "Party",
+        "Casual"
+      ],
+      "season": "Winter",
+      "stock": 14,
+      "image": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/2ab2f5b3-441a-430c-a605-2ac9d06007c01604906586315-28-Essentials-Dresses.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Black Floral Fit-and-Flare Dress - Modern"
+    },
+    {
+      "id": "68",
+      "sku": "FS-WO-0068",
+      "brand": "Biba",
+      "name": "Blue High-Rise Straight Jeans - Urban",
+      "price": 1299,
+      "originalPrice": 1730,
+      "discountPercent": 25,
+      "rating": 4.9,
+      "ratingCount": 2217,
+      "description": "Blue High-Rise Straight Jeans - Urban. made with a comfortable feel and a finish suited to regular wear. Suitable for casual, everyday wear.",
+      "category": "Womens",
+      "subCategory": "Jeans",
+      "gender": "Womens",
+      "sizes": [
+        "26",
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "colors": [
+        "Blue",
+        "Black",
+        "Grey"
+      ],
+      "selectedColor": "Blue",
+      "material": "Denim",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 34,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/cd843509-16fe-4437-a814-90f3eea6bb4b1604906586922-41-Banner-AllOrganic.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Blue High-Rise Straight Jeans - Urban"
+    },
+    {
+      "id": "69",
+      "sku": "FS-WO-0069",
+      "brand": "Vero Moda",
+      "name": "White Cotton Round-Neck T-Shirt - Weekend",
+      "price": 2299,
+      "originalPrice": 3280,
+      "discountPercent": 30,
+      "rating": 3.6,
+      "ratingCount": 1411,
+      "description": "White Cotton Round-Neck T-Shirt - Weekend. an easy-to-pair wardrobe staple for casual and occasion styling. Suitable for casual, everyday wear.",
+      "category": "Womens",
+      "subCategory": "T-Shirts",
+      "gender": "Womens",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "White",
+        "Black",
+        "Lavender",
+        "Green"
+      ],
+      "selectedColor": "White",
+      "material": "Cotton",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 14,
+      "image": "https://constant.myntassets.com/pwa/assets/img/3fd040fc-431d-4060-9469-f0c11b7329121559216916380-women-category-cards_06_tshirts.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "White Cotton Round-Neck T-Shirt - Weekend"
+    },
+    {
+      "id": "70",
+      "sku": "FS-WO-0070",
+      "brand": "Tokyo Talkies",
+      "name": "Beige Structured Everyday Handbag - Smart",
+      "price": 699,
+      "originalPrice": 1080,
+      "discountPercent": 35,
+      "rating": 3.7,
+      "ratingCount": 1220,
+      "description": "Beige Structured Everyday Handbag - Smart. combining practical details with a clean, versatile look. Suitable for work, casual wear.",
+      "category": "Womens",
+      "subCategory": "Handbags",
+      "gender": "Womens",
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Tan",
+        "Black",
+        "Beige"
+      ],
+      "selectedColor": "Beige",
+      "material": "Synthetic",
+      "occasion": [
+        "Work",
+        "Casual"
+      ],
+      "season": "Summer",
+      "stock": 55,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/d878e27a-f64d-45c9-bd9b-ee257b49894f1604906586980-42-Banner-EssentialStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Beige Structured Everyday Handbag - Smart"
+    },
+    {
+      "id": "71",
+      "sku": "FS-WO-0071",
+      "brand": "KALINI",
+      "name": "Pink Printed Kurta Set - Everyday",
+      "price": 1799,
+      "originalPrice": 2000,
+      "discountPercent": 10,
+      "rating": 3.8,
+      "ratingCount": 665,
+      "description": "Pink Printed Kurta Set - Everyday. designed for everyday comfort and easy styling. Suitable for festive, traditional wear.",
+      "category": "Womens",
+      "subCategory": "Ethnic Wear",
+      "gender": "Womens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Pink",
+        "Blue",
+        "Green"
+      ],
+      "selectedColor": "Pink",
+      "material": "Cotton Blend",
+      "occasion": [
+        "Festive",
+        "Traditional"
+      ],
+      "season": "Winter",
+      "stock": 58,
+      "image": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/c22c8c4b-753a-4f90-8def-511d2ed6caf31604906586731-37-Essentials-EthnicWear.jpg",
+      "isFeatured": true,
+      "isActive": true,
+      "imageAlt": "Pink Printed Kurta Set - Everyday"
+    },
+    {
+      "id": "72",
+      "sku": "FS-WO-0072",
+      "brand": "Harpa",
+      "name": "Black Comfortable Flat Sandals - Modern",
+      "price": 399,
+      "originalPrice": 470,
+      "discountPercent": 15,
+      "rating": 3.9,
+      "ratingCount": 31,
+      "description": "Black Comfortable Flat Sandals - Modern. featuring a versatile silhouette for a contemporary wardrobe. Suitable for casual, everyday wear.",
+      "category": "Womens",
+      "subCategory": "Footwear",
+      "gender": "Womens",
+      "sizes": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "colors": [
+        "Tan",
+        "Black",
+        "Gold"
+      ],
+      "selectedColor": "Black",
+      "material": "Synthetic",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 33,
+      "image": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/33368b8b-8702-4108-96a9-b8fa5b7ed36f1604906586455-31-Essentials-FlipFlop_sandals.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Black Comfortable Flat Sandals - Modern"
+    },
+    {
+      "id": "73",
+      "sku": "FS-WO-0073",
+      "brand": "Tokyo Talkies",
+      "name": "Black Printed Relaxed-Fit Top - Urban",
+      "price": 999,
+      "originalPrice": 1250,
+      "discountPercent": 20,
+      "rating": 4,
+      "ratingCount": 2068,
+      "description": "Black Printed Relaxed-Fit Top - Urban. made with a comfortable feel and a finish suited to regular wear. Suitable for casual, everyday wear.",
+      "category": "Womens",
+      "subCategory": "Tops",
+      "gender": "Womens",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "White",
+        "Pink",
+        "Blue"
+      ],
+      "selectedColor": "Black",
+      "material": "Viscose",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 22,
+      "image": "https://constant.myntassets.com/pwa/assets/img/a876ce8c-5b1d-4b87-a5cd-626f20b8c1171559216916411-women-category-cards_03_tops.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Black Printed Relaxed-Fit Top - Urban"
+    },
+    {
+      "id": "74",
+      "sku": "FS-WO-0074",
+      "brand": "KALINI",
+      "name": "Green Embroidered Straight Kurta - Weekend",
+      "price": 2299,
+      "originalPrice": 3070,
+      "discountPercent": 25,
+      "rating": 4.1,
+      "ratingCount": 2097,
+      "description": "Green Embroidered Straight Kurta - Weekend. an easy-to-pair wardrobe staple for casual and occasion styling. Suitable for festive, traditional wear.",
+      "category": "Womens",
+      "subCategory": "Kurtas",
+      "gender": "Womens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Blue",
+        "Green",
+        "Maroon",
+        "Yellow"
+      ],
+      "selectedColor": "Green",
+      "material": "Cotton",
+      "occasion": [
+        "Festive",
+        "Traditional"
+      ],
+      "season": "Summer",
+      "stock": 13,
+      "image": "https://constant.myntassets.com/pwa/assets/img/4d76fbbe-d72b-4df3-86f9-59e7152b66b51559216916400-women-category-cards_04_kurta_Sets.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Green Embroidered Straight Kurta - Weekend"
+    },
+    {
+      "id": "75",
+      "sku": "FS-WO-0075",
+      "brand": "Harpa",
+      "name": "Blue Floral Fit-and-Flare Dress - Smart",
+      "price": 699,
+      "originalPrice": 1000,
+      "discountPercent": 30,
+      "rating": 4.2,
+      "ratingCount": 1240,
+      "description": "Blue Floral Fit-and-Flare Dress - Smart. combining practical details with a clean, versatile look. Suitable for party, casual wear.",
+      "category": "Womens",
+      "subCategory": "Dresses",
+      "gender": "Womens",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Pink",
+        "Blue",
+        "Black"
+      ],
+      "selectedColor": "Blue",
+      "material": "Polyester",
+      "occasion": [
+        "Party",
+        "Casual"
+      ],
+      "season": "Winter",
+      "stock": 81,
+      "image": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/2ab2f5b3-441a-430c-a605-2ac9d06007c01604906586315-28-Essentials-Dresses.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Blue Floral Fit-and-Flare Dress - Smart"
+    },
+    {
+      "id": "76",
+      "sku": "FS-WO-0076",
+      "brand": "Libas",
+      "name": "Grey High-Rise Straight Jeans - Everyday",
+      "price": 1299,
+      "originalPrice": 2000,
+      "discountPercent": 35,
+      "rating": 4.3,
+      "ratingCount": 2097,
+      "description": "Grey High-Rise Straight Jeans - Everyday. designed for everyday comfort and easy styling. Suitable for casual, everyday wear.",
+      "category": "Womens",
+      "subCategory": "Jeans",
+      "gender": "Womens",
+      "sizes": [
+        "26",
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "colors": [
+        "Blue",
+        "Black",
+        "Grey"
+      ],
+      "selectedColor": "Grey",
+      "material": "Denim",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 77,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/cd843509-16fe-4437-a814-90f3eea6bb4b1604906586922-41-Banner-AllOrganic.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Grey High-Rise Straight Jeans - Everyday"
+    },
+    {
+      "id": "77",
+      "sku": "FS-WO-0077",
+      "brand": "Anouk",
+      "name": "White Cotton Round-Neck T-Shirt - Modern",
+      "price": 399,
+      "originalPrice": 440,
+      "discountPercent": 10,
+      "rating": 4.4,
+      "ratingCount": 832,
+      "description": "White Cotton Round-Neck T-Shirt - Modern. featuring a versatile silhouette for a contemporary wardrobe. Suitable for casual, everyday wear.",
+      "category": "Womens",
+      "subCategory": "T-Shirts",
+      "gender": "Womens",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "White",
+        "Black",
+        "Lavender",
+        "Green"
+      ],
+      "selectedColor": "White",
+      "material": "Cotton",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 19,
+      "image": "https://constant.myntassets.com/pwa/assets/img/3fd040fc-431d-4060-9469-f0c11b7329121559216916380-women-category-cards_06_tshirts.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "White Cotton Round-Neck T-Shirt - Modern"
+    },
+    {
+      "id": "78",
+      "sku": "FS-WO-0078",
+      "brand": "DressBerry",
+      "name": "Black Structured Everyday Handbag - Urban",
+      "price": 999,
+      "originalPrice": 1180,
+      "discountPercent": 15,
+      "rating": 4.5,
+      "ratingCount": 1549,
+      "description": "Black Structured Everyday Handbag - Urban. made with a comfortable feel and a finish suited to regular wear. Suitable for work, casual wear.",
+      "category": "Womens",
+      "subCategory": "Handbags",
+      "gender": "Womens",
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        "Tan",
+        "Black",
+        "Beige"
+      ],
+      "selectedColor": "Black",
+      "material": "Synthetic",
+      "occasion": [
+        "Work",
+        "Casual"
+      ],
+      "season": "Summer",
+      "stock": 20,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/d878e27a-f64d-45c9-bd9b-ee257b49894f1604906586980-42-Banner-EssentialStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Black Structured Everyday Handbag - Urban"
+    },
+    {
+      "id": "79",
+      "sku": "FS-WO-0079",
+      "brand": "MANGO",
+      "name": "Green Printed Kurta Set - Weekend",
+      "price": 1799,
+      "originalPrice": 2250,
+      "discountPercent": 20,
+      "rating": 4.6,
+      "ratingCount": 2227,
+      "description": "Green Printed Kurta Set - Weekend. an easy-to-pair wardrobe staple for casual and occasion styling. Suitable for festive, traditional wear.",
+      "category": "Womens",
+      "subCategory": "Ethnic Wear",
+      "gender": "Womens",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "colors": [
+        "Pink",
+        "Blue",
+        "Green"
+      ],
+      "selectedColor": "Green",
+      "material": "Cotton Blend",
+      "occasion": [
+        "Festive",
+        "Traditional"
+      ],
+      "season": "Winter",
+      "stock": 67,
+      "image": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/c22c8c4b-753a-4f90-8def-511d2ed6caf31604906586731-37-Essentials-EthnicWear.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Green Printed Kurta Set - Weekend"
+    },
+    {
+      "id": "80",
+      "sku": "FS-WO-0080",
+      "brand": "SASSAFRAS",
+      "name": "Tan Comfortable Flat Sandals - Smart",
+      "price": 699,
+      "originalPrice": 930,
+      "discountPercent": 25,
+      "rating": 4.7,
+      "ratingCount": 20,
+      "description": "Tan Comfortable Flat Sandals - Smart. combining practical details with a clean, versatile look. Suitable for casual, everyday wear.",
+      "category": "Womens",
+      "subCategory": "Footwear",
+      "gender": "Womens",
+      "sizes": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "colors": [
+        "Tan",
+        "Black",
+        "Gold"
+      ],
+      "selectedColor": "Tan",
+      "material": "Synthetic",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 76,
+      "image": "https://assets.myntassets.com/w_160,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/33368b8b-8702-4108-96a9-b8fa5b7ed36f1604906586455-31-Essentials-FlipFlop_sandals.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Tan Comfortable Flat Sandals - Smart"
+    },
+    {
+      "id": "81",
+      "sku": "FS-KI-0081",
+      "brand": "YK",
+      "name": "Yellow Printed Cotton T-Shirt - Everyday",
+      "price": 299,
+      "originalPrice": 330,
+      "discountPercent": 10,
+      "rating": 3.6,
+      "ratingCount": 1345,
+      "description": "Yellow Printed Cotton T-Shirt - Everyday. designed for everyday comfort and easy styling. Suitable for everyday, casual wear.",
+      "category": "Kids",
+      "subCategory": "T-Shirts",
+      "gender": "Kids",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Yellow",
+        "Blue",
+        "Red",
+        "White"
+      ],
+      "selectedColor": "Yellow",
+      "material": "Cotton",
+      "occasion": [
+        "Everyday",
+        "Casual"
+      ],
+      "season": "All Season",
+      "stock": 62,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": true,
+      "isActive": true,
+      "imageAlt": "Yellow Printed Cotton T-Shirt - Everyday"
+    },
+    {
+      "id": "82",
+      "sku": "FS-KI-0082",
+      "brand": "H&M",
+      "name": "Blue Party Wear A-Line Dress - Modern",
+      "price": 699,
+      "originalPrice": 820,
+      "discountPercent": 15,
+      "rating": 3.7,
+      "ratingCount": 97,
+      "description": "Blue Party Wear A-Line Dress - Modern. featuring a versatile silhouette for a contemporary wardrobe. Suitable for party, festive wear.",
+      "category": "Kids",
+      "subCategory": "Dresses",
+      "gender": "Kids",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Pink",
+        "Blue",
+        "Yellow"
+      ],
+      "selectedColor": "Blue",
+      "material": "Cotton Blend",
+      "occasion": [
+        "Party",
+        "Festive"
+      ],
+      "season": "Summer",
+      "stock": 14,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Blue Party Wear A-Line Dress - Modern"
+    },
+    {
+      "id": "83",
+      "sku": "FS-KI-0083",
+      "brand": "Mango Kids",
+      "name": "Blue Stretch Denim Jeans - Urban",
+      "price": 1299,
+      "originalPrice": 1620,
+      "discountPercent": 20,
+      "rating": 3.8,
+      "ratingCount": 1504,
+      "description": "Blue Stretch Denim Jeans - Urban. made with a comfortable feel and a finish suited to regular wear. Suitable for casual, everyday wear.",
+      "category": "Kids",
+      "subCategory": "Jeans",
+      "gender": "Kids",
+      "sizes": [
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Blue",
+        "Black"
+      ],
+      "selectedColor": "Blue",
+      "material": "Denim",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "Winter",
+      "stock": 39,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Blue Stretch Denim Jeans - Urban"
+    },
+    {
+      "id": "84",
+      "sku": "FS-KI-0084",
+      "brand": "Mini Klub",
+      "name": "Green T-Shirt and Shorts Set - Weekend",
+      "price": 699,
+      "originalPrice": 930,
+      "discountPercent": 25,
+      "rating": 3.9,
+      "ratingCount": 998,
+      "description": "Green T-Shirt and Shorts Set - Weekend. an easy-to-pair wardrobe staple for casual and occasion styling. Suitable for casual, summer wear.",
+      "category": "Kids",
+      "subCategory": "Sets",
+      "gender": "Kids",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Green",
+        "Blue",
+        "Orange"
+      ],
+      "selectedColor": "Green",
+      "material": "Cotton",
+      "occasion": [
+        "Casual",
+        "Summer"
+      ],
+      "season": "All Season",
+      "stock": 7,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Green T-Shirt and Shorts Set - Weekend"
+    },
+    {
+      "id": "85",
+      "sku": "FS-KI-0085",
+      "brand": "Pantaloons Junior",
+      "name": "Blue Lightweight Casual Sneakers - Smart",
+      "price": 1299,
+      "originalPrice": 1860,
+      "discountPercent": 30,
+      "rating": 4,
+      "ratingCount": 1004,
+      "description": "Blue Lightweight Casual Sneakers - Smart. combining practical details with a clean, versatile look. Suitable for everyday, casual wear.",
+      "category": "Kids",
+      "subCategory": "Footwear",
+      "gender": "Kids",
+      "sizes": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "1",
+        "2"
+      ],
+      "colors": [
+        "White",
+        "Blue",
+        "Pink"
+      ],
+      "selectedColor": "Blue",
+      "material": "Synthetic",
+      "occasion": [
+        "Everyday",
+        "Casual"
+      ],
+      "season": "All Season",
+      "stock": 72,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Blue Lightweight Casual Sneakers - Smart"
+    },
+    {
+      "id": "86",
+      "sku": "FS-KI-0086",
+      "brand": "YK",
+      "name": "Blue Printed Cotton T-Shirt - Everyday",
+      "price": 499,
+      "originalPrice": 770,
+      "discountPercent": 35,
+      "rating": 4.1,
+      "ratingCount": 340,
+      "description": "Blue Printed Cotton T-Shirt - Everyday. designed for everyday comfort and easy styling. Suitable for everyday, casual wear.",
+      "category": "Kids",
+      "subCategory": "T-Shirts",
+      "gender": "Kids",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Yellow",
+        "Blue",
+        "Red",
+        "White"
+      ],
+      "selectedColor": "Blue",
+      "material": "Cotton",
+      "occasion": [
+        "Everyday",
+        "Casual"
+      ],
+      "season": "Summer",
+      "stock": 10,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Blue Printed Cotton T-Shirt - Everyday"
+    },
+    {
+      "id": "87",
+      "sku": "FS-KI-0087",
+      "brand": "H&M",
+      "name": "Pink Party Wear A-Line Dress - Modern",
+      "price": 1299,
+      "originalPrice": 1440,
+      "discountPercent": 10,
+      "rating": 4.2,
+      "ratingCount": 2008,
+      "description": "Pink Party Wear A-Line Dress - Modern. featuring a versatile silhouette for a contemporary wardrobe. Suitable for party, festive wear.",
+      "category": "Kids",
+      "subCategory": "Dresses",
+      "gender": "Kids",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Pink",
+        "Blue",
+        "Yellow"
+      ],
+      "selectedColor": "Pink",
+      "material": "Cotton Blend",
+      "occasion": [
+        "Party",
+        "Festive"
+      ],
+      "season": "Winter",
+      "stock": 8,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Pink Party Wear A-Line Dress - Modern"
+    },
+    {
+      "id": "88",
+      "sku": "FS-KI-0088",
+      "brand": "Mango Kids",
+      "name": "Black Stretch Denim Jeans - Urban",
+      "price": 499,
+      "originalPrice": 590,
+      "discountPercent": 15,
+      "rating": 4.3,
+      "ratingCount": 2199,
+      "description": "Black Stretch Denim Jeans - Urban. made with a comfortable feel and a finish suited to regular wear. Suitable for casual, everyday wear.",
+      "category": "Kids",
+      "subCategory": "Jeans",
+      "gender": "Kids",
+      "sizes": [
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Blue",
+        "Black"
+      ],
+      "selectedColor": "Black",
+      "material": "Denim",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 16,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Black Stretch Denim Jeans - Urban"
+    },
+    {
+      "id": "89",
+      "sku": "FS-KI-0089",
+      "brand": "Mini Klub",
+      "name": "Orange T-Shirt and Shorts Set - Weekend",
+      "price": 999,
+      "originalPrice": 1250,
+      "discountPercent": 20,
+      "rating": 4.4,
+      "ratingCount": 543,
+      "description": "Orange T-Shirt and Shorts Set - Weekend. an easy-to-pair wardrobe staple for casual and occasion styling. Suitable for casual, summer wear.",
+      "category": "Kids",
+      "subCategory": "Sets",
+      "gender": "Kids",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Green",
+        "Blue",
+        "Orange"
+      ],
+      "selectedColor": "Orange",
+      "material": "Cotton",
+      "occasion": [
+        "Casual",
+        "Summer"
+      ],
+      "season": "All Season",
+      "stock": 84,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Orange T-Shirt and Shorts Set - Weekend"
+    },
+    {
+      "id": "90",
+      "sku": "FS-KI-0090",
+      "brand": "Pantaloons Junior",
+      "name": "White Lightweight Casual Sneakers - Smart",
+      "price": 499,
+      "originalPrice": 670,
+      "discountPercent": 25,
+      "rating": 4.5,
+      "ratingCount": 1964,
+      "description": "White Lightweight Casual Sneakers - Smart. combining practical details with a clean, versatile look. Suitable for everyday, casual wear.",
+      "category": "Kids",
+      "subCategory": "Footwear",
+      "gender": "Kids",
+      "sizes": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "1",
+        "2"
+      ],
+      "colors": [
+        "White",
+        "Blue",
+        "Pink"
+      ],
+      "selectedColor": "White",
+      "material": "Synthetic",
+      "occasion": [
+        "Everyday",
+        "Casual"
+      ],
+      "season": "Summer",
+      "stock": 70,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "White Lightweight Casual Sneakers - Smart"
+    },
+    {
+      "id": "91",
+      "sku": "FS-KI-0091",
+      "brand": "YK",
+      "name": "Red Printed Cotton T-Shirt - Everyday",
+      "price": 999,
+      "originalPrice": 1430,
+      "discountPercent": 30,
+      "rating": 4.6,
+      "ratingCount": 694,
+      "description": "Red Printed Cotton T-Shirt - Everyday. designed for everyday comfort and easy styling. Suitable for everyday, casual wear.",
+      "category": "Kids",
+      "subCategory": "T-Shirts",
+      "gender": "Kids",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Yellow",
+        "Blue",
+        "Red",
+        "White"
+      ],
+      "selectedColor": "Red",
+      "material": "Cotton",
+      "occasion": [
+        "Everyday",
+        "Casual"
+      ],
+      "season": "Winter",
+      "stock": 33,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": true,
+      "isActive": true,
+      "imageAlt": "Red Printed Cotton T-Shirt - Everyday"
+    },
+    {
+      "id": "92",
+      "sku": "FS-KI-0092",
+      "brand": "H&M",
+      "name": "Yellow Party Wear A-Line Dress - Modern",
+      "price": 299,
+      "originalPrice": 460,
+      "discountPercent": 35,
+      "rating": 4.7,
+      "ratingCount": 2179,
+      "description": "Yellow Party Wear A-Line Dress - Modern. featuring a versatile silhouette for a contemporary wardrobe. Suitable for party, festive wear.",
+      "category": "Kids",
+      "subCategory": "Dresses",
+      "gender": "Kids",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Pink",
+        "Blue",
+        "Yellow"
+      ],
+      "selectedColor": "Yellow",
+      "material": "Cotton Blend",
+      "occasion": [
+        "Party",
+        "Festive"
+      ],
+      "season": "All Season",
+      "stock": 77,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Yellow Party Wear A-Line Dress - Modern"
+    },
+    {
+      "id": "93",
+      "sku": "FS-KI-0093",
+      "brand": "Mango Kids",
+      "name": "Blue Stretch Denim Jeans - Urban",
+      "price": 999,
+      "originalPrice": 1110,
+      "discountPercent": 10,
+      "rating": 4.8,
+      "ratingCount": 1751,
+      "description": "Blue Stretch Denim Jeans - Urban. made with a comfortable feel and a finish suited to regular wear. Suitable for casual, everyday wear.",
+      "category": "Kids",
+      "subCategory": "Jeans",
+      "gender": "Kids",
+      "sizes": [
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Blue",
+        "Black"
+      ],
+      "selectedColor": "Blue",
+      "material": "Denim",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 27,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Blue Stretch Denim Jeans - Urban"
+    },
+    {
+      "id": "94",
+      "sku": "FS-KI-0094",
+      "brand": "Mini Klub",
+      "name": "Blue T-Shirt and Shorts Set - Weekend",
+      "price": 299,
+      "originalPrice": 350,
+      "discountPercent": 15,
+      "rating": 4.9,
+      "ratingCount": 2226,
+      "description": "Blue T-Shirt and Shorts Set - Weekend. an easy-to-pair wardrobe staple for casual and occasion styling. Suitable for casual, summer wear.",
+      "category": "Kids",
+      "subCategory": "Sets",
+      "gender": "Kids",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Green",
+        "Blue",
+        "Orange"
+      ],
+      "selectedColor": "Blue",
+      "material": "Cotton",
+      "occasion": [
+        "Casual",
+        "Summer"
+      ],
+      "season": "Summer",
+      "stock": 25,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Blue T-Shirt and Shorts Set - Weekend"
+    },
+    {
+      "id": "95",
+      "sku": "FS-KI-0095",
+      "brand": "Pantaloons Junior",
+      "name": "Pink Lightweight Casual Sneakers - Smart",
+      "price": 699,
+      "originalPrice": 870,
+      "discountPercent": 20,
+      "rating": 3.6,
+      "ratingCount": 1294,
+      "description": "Pink Lightweight Casual Sneakers - Smart. combining practical details with a clean, versatile look. Suitable for everyday, casual wear.",
+      "category": "Kids",
+      "subCategory": "Footwear",
+      "gender": "Kids",
+      "sizes": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "1",
+        "2"
+      ],
+      "colors": [
+        "White",
+        "Blue",
+        "Pink"
+      ],
+      "selectedColor": "Pink",
+      "material": "Synthetic",
+      "occasion": [
+        "Everyday",
+        "Casual"
+      ],
+      "season": "Winter",
+      "stock": 51,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Pink Lightweight Casual Sneakers - Smart"
+    },
+    {
+      "id": "96",
+      "sku": "FS-KI-0096",
+      "brand": "YK",
+      "name": "White Printed Cotton T-Shirt - Everyday",
+      "price": 299,
+      "originalPrice": 400,
+      "discountPercent": 25,
+      "rating": 3.7,
+      "ratingCount": 1547,
+      "description": "White Printed Cotton T-Shirt - Everyday. designed for everyday comfort and easy styling. Suitable for everyday, casual wear.",
+      "category": "Kids",
+      "subCategory": "T-Shirts",
+      "gender": "Kids",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Yellow",
+        "Blue",
+        "Red",
+        "White"
+      ],
+      "selectedColor": "White",
+      "material": "Cotton",
+      "occasion": [
+        "Everyday",
+        "Casual"
+      ],
+      "season": "All Season",
+      "stock": 56,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "White Printed Cotton T-Shirt - Everyday"
+    },
+    {
+      "id": "97",
+      "sku": "FS-KI-0097",
+      "brand": "H&M",
+      "name": "Blue Party Wear A-Line Dress - Modern",
+      "price": 699,
+      "originalPrice": 1000,
+      "discountPercent": 30,
+      "rating": 3.8,
+      "ratingCount": 2137,
+      "description": "Blue Party Wear A-Line Dress - Modern. featuring a versatile silhouette for a contemporary wardrobe. Suitable for party, festive wear.",
+      "category": "Kids",
+      "subCategory": "Dresses",
+      "gender": "Kids",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Pink",
+        "Blue",
+        "Yellow"
+      ],
+      "selectedColor": "Blue",
+      "material": "Cotton Blend",
+      "occasion": [
+        "Party",
+        "Festive"
+      ],
+      "season": "All Season",
+      "stock": 57,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Blue Party Wear A-Line Dress - Modern"
+    },
+    {
+      "id": "98",
+      "sku": "FS-KI-0098",
+      "brand": "Mango Kids",
+      "name": "Black Stretch Denim Jeans - Urban",
+      "price": 1299,
+      "originalPrice": 2000,
+      "discountPercent": 35,
+      "rating": 3.9,
+      "ratingCount": 513,
+      "description": "Black Stretch Denim Jeans - Urban. made with a comfortable feel and a finish suited to regular wear. Suitable for casual, everyday wear.",
+      "category": "Kids",
+      "subCategory": "Jeans",
+      "gender": "Kids",
+      "sizes": [
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Blue",
+        "Black"
+      ],
+      "selectedColor": "Black",
+      "material": "Denim",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "Summer",
+      "stock": 31,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Black Stretch Denim Jeans - Urban"
+    },
+    {
+      "id": "99",
+      "sku": "FS-KI-0099",
+      "brand": "Mini Klub",
+      "name": "Green T-Shirt and Shorts Set - Weekend",
+      "price": 699,
+      "originalPrice": 780,
+      "discountPercent": 10,
+      "rating": 4,
+      "ratingCount": 938,
+      "description": "Green T-Shirt and Shorts Set - Weekend. an easy-to-pair wardrobe staple for casual and occasion styling. Suitable for casual, summer wear.",
+      "category": "Kids",
+      "subCategory": "Sets",
+      "gender": "Kids",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Green",
+        "Blue",
+        "Orange"
+      ],
+      "selectedColor": "Green",
+      "material": "Cotton",
+      "occasion": [
+        "Casual",
+        "Summer"
+      ],
+      "season": "Winter",
+      "stock": 8,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Green T-Shirt and Shorts Set - Weekend"
+    },
+    {
+      "id": "100",
+      "sku": "FS-KI-0100",
+      "brand": "Pantaloons Junior",
+      "name": "Blue Lightweight Casual Sneakers - Smart",
+      "price": 1299,
+      "originalPrice": 1530,
+      "discountPercent": 15,
+      "rating": 4.1,
+      "ratingCount": 1402,
+      "description": "Blue Lightweight Casual Sneakers - Smart. combining practical details with a clean, versatile look. Suitable for everyday, casual wear.",
+      "category": "Kids",
+      "subCategory": "Footwear",
+      "gender": "Kids",
+      "sizes": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "1",
+        "2"
+      ],
+      "colors": [
+        "White",
+        "Blue",
+        "Pink"
+      ],
+      "selectedColor": "Blue",
+      "material": "Synthetic",
+      "occasion": [
+        "Everyday",
+        "Casual"
+      ],
+      "season": "All Season",
+      "stock": 2,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Blue Lightweight Casual Sneakers - Smart"
+    },
+    {
+      "id": "101",
+      "sku": "FS-KI-0101",
+      "brand": "YK",
+      "name": "Yellow Printed Cotton T-Shirt - Everyday",
+      "price": 499,
+      "originalPrice": 620,
+      "discountPercent": 20,
+      "rating": 4.2,
+      "ratingCount": 2427,
+      "description": "Yellow Printed Cotton T-Shirt - Everyday. designed for everyday comfort and easy styling. Suitable for everyday, casual wear.",
+      "category": "Kids",
+      "subCategory": "T-Shirts",
+      "gender": "Kids",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Yellow",
+        "Blue",
+        "Red",
+        "White"
+      ],
+      "selectedColor": "Yellow",
+      "material": "Cotton",
+      "occasion": [
+        "Everyday",
+        "Casual"
+      ],
+      "season": "All Season",
+      "stock": 70,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": true,
+      "isActive": true,
+      "imageAlt": "Yellow Printed Cotton T-Shirt - Everyday"
+    },
+    {
+      "id": "102",
+      "sku": "FS-KI-0102",
+      "brand": "H&M",
+      "name": "Pink Party Wear A-Line Dress - Modern",
+      "price": 1299,
+      "originalPrice": 1730,
+      "discountPercent": 25,
+      "rating": 4.3,
+      "ratingCount": 960,
+      "description": "Pink Party Wear A-Line Dress - Modern. featuring a versatile silhouette for a contemporary wardrobe. Suitable for party, festive wear.",
+      "category": "Kids",
+      "subCategory": "Dresses",
+      "gender": "Kids",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Pink",
+        "Blue",
+        "Yellow"
+      ],
+      "selectedColor": "Pink",
+      "material": "Cotton Blend",
+      "occasion": [
+        "Party",
+        "Festive"
+      ],
+      "season": "Summer",
+      "stock": 75,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Pink Party Wear A-Line Dress - Modern"
+    },
+    {
+      "id": "103",
+      "sku": "FS-KI-0103",
+      "brand": "Mango Kids",
+      "name": "Blue Stretch Denim Jeans - Urban",
+      "price": 499,
+      "originalPrice": 710,
+      "discountPercent": 30,
+      "rating": 4.4,
+      "ratingCount": 920,
+      "description": "Blue Stretch Denim Jeans - Urban. made with a comfortable feel and a finish suited to regular wear. Suitable for casual, everyday wear.",
+      "category": "Kids",
+      "subCategory": "Jeans",
+      "gender": "Kids",
+      "sizes": [
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Blue",
+        "Black"
+      ],
+      "selectedColor": "Blue",
+      "material": "Denim",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "Winter",
+      "stock": 0,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Blue Stretch Denim Jeans - Urban"
+    },
+    {
+      "id": "104",
+      "sku": "FS-KI-0104",
+      "brand": "Mini Klub",
+      "name": "Orange T-Shirt and Shorts Set - Weekend",
+      "price": 999,
+      "originalPrice": 1540,
+      "discountPercent": 35,
+      "rating": 4.5,
+      "ratingCount": 308,
+      "description": "Orange T-Shirt and Shorts Set - Weekend. an easy-to-pair wardrobe staple for casual and occasion styling. Suitable for casual, summer wear.",
+      "category": "Kids",
+      "subCategory": "Sets",
+      "gender": "Kids",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Green",
+        "Blue",
+        "Orange"
+      ],
+      "selectedColor": "Orange",
+      "material": "Cotton",
+      "occasion": [
+        "Casual",
+        "Summer"
+      ],
+      "season": "All Season",
+      "stock": 80,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Orange T-Shirt and Shorts Set - Weekend"
+    },
+    {
+      "id": "105",
+      "sku": "FS-KI-0105",
+      "brand": "Pantaloons Junior",
+      "name": "White Lightweight Casual Sneakers - Smart",
+      "price": 499,
+      "originalPrice": 550,
+      "discountPercent": 10,
+      "rating": 4.6,
+      "ratingCount": 259,
+      "description": "White Lightweight Casual Sneakers - Smart. combining practical details with a clean, versatile look. Suitable for everyday, casual wear.",
+      "category": "Kids",
+      "subCategory": "Footwear",
+      "gender": "Kids",
+      "sizes": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "1",
+        "2"
+      ],
+      "colors": [
+        "White",
+        "Blue",
+        "Pink"
+      ],
+      "selectedColor": "White",
+      "material": "Synthetic",
+      "occasion": [
+        "Everyday",
+        "Casual"
+      ],
+      "season": "All Season",
+      "stock": 29,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "White Lightweight Casual Sneakers - Smart"
+    },
+    {
+      "id": "106",
+      "sku": "FS-KI-0106",
+      "brand": "YK",
+      "name": "Blue Printed Cotton T-Shirt - Everyday",
+      "price": 999,
+      "originalPrice": 1180,
+      "discountPercent": 15,
+      "rating": 4.7,
+      "ratingCount": 294,
+      "description": "Blue Printed Cotton T-Shirt - Everyday. designed for everyday comfort and easy styling. Suitable for everyday, casual wear.",
+      "category": "Kids",
+      "subCategory": "T-Shirts",
+      "gender": "Kids",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Yellow",
+        "Blue",
+        "Red",
+        "White"
+      ],
+      "selectedColor": "Blue",
+      "material": "Cotton",
+      "occasion": [
+        "Everyday",
+        "Casual"
+      ],
+      "season": "Summer",
+      "stock": 4,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Blue Printed Cotton T-Shirt - Everyday"
+    },
+    {
+      "id": "107",
+      "sku": "FS-KI-0107",
+      "brand": "H&M",
+      "name": "Yellow Party Wear A-Line Dress - Modern",
+      "price": 299,
+      "originalPrice": 370,
+      "discountPercent": 20,
+      "rating": 4.8,
+      "ratingCount": 1371,
+      "description": "Yellow Party Wear A-Line Dress - Modern. featuring a versatile silhouette for a contemporary wardrobe. Suitable for party, festive wear.",
+      "category": "Kids",
+      "subCategory": "Dresses",
+      "gender": "Kids",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Pink",
+        "Blue",
+        "Yellow"
+      ],
+      "selectedColor": "Yellow",
+      "material": "Cotton Blend",
+      "occasion": [
+        "Party",
+        "Festive"
+      ],
+      "season": "Winter",
+      "stock": 9,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Yellow Party Wear A-Line Dress - Modern"
+    },
+    {
+      "id": "108",
+      "sku": "FS-KI-0108",
+      "brand": "Mango Kids",
+      "name": "Black Stretch Denim Jeans - Urban",
+      "price": 999,
+      "originalPrice": 1330,
+      "discountPercent": 25,
+      "rating": 4.9,
+      "ratingCount": 2123,
+      "description": "Black Stretch Denim Jeans - Urban. made with a comfortable feel and a finish suited to regular wear. Suitable for casual, everyday wear.",
+      "category": "Kids",
+      "subCategory": "Jeans",
+      "gender": "Kids",
+      "sizes": [
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Blue",
+        "Black"
+      ],
+      "selectedColor": "Black",
+      "material": "Denim",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 30,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Black Stretch Denim Jeans - Urban"
+    },
+    {
+      "id": "109",
+      "sku": "FS-KI-0109",
+      "brand": "Mini Klub",
+      "name": "Blue T-Shirt and Shorts Set - Weekend",
+      "price": 299,
+      "originalPrice": 430,
+      "discountPercent": 30,
+      "rating": 3.6,
+      "ratingCount": 1158,
+      "description": "Blue T-Shirt and Shorts Set - Weekend. an easy-to-pair wardrobe staple for casual and occasion styling. Suitable for casual, summer wear.",
+      "category": "Kids",
+      "subCategory": "Sets",
+      "gender": "Kids",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Green",
+        "Blue",
+        "Orange"
+      ],
+      "selectedColor": "Blue",
+      "material": "Cotton",
+      "occasion": [
+        "Casual",
+        "Summer"
+      ],
+      "season": "All Season",
+      "stock": 85,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Blue T-Shirt and Shorts Set - Weekend"
+    },
+    {
+      "id": "110",
+      "sku": "FS-KI-0110",
+      "brand": "Pantaloons Junior",
+      "name": "Pink Lightweight Casual Sneakers - Smart",
+      "price": 699,
+      "originalPrice": 1080,
+      "discountPercent": 35,
+      "rating": 3.7,
+      "ratingCount": 2006,
+      "description": "Pink Lightweight Casual Sneakers - Smart. combining practical details with a clean, versatile look. Suitable for everyday, casual wear.",
+      "category": "Kids",
+      "subCategory": "Footwear",
+      "gender": "Kids",
+      "sizes": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "1",
+        "2"
+      ],
+      "colors": [
+        "White",
+        "Blue",
+        "Pink"
+      ],
+      "selectedColor": "Pink",
+      "material": "Synthetic",
+      "occasion": [
+        "Everyday",
+        "Casual"
+      ],
+      "season": "Summer",
+      "stock": 27,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Pink Lightweight Casual Sneakers - Smart"
+    },
+    {
+      "id": "111",
+      "sku": "FS-KI-0111",
+      "brand": "YK",
+      "name": "Red Printed Cotton T-Shirt - Everyday",
+      "price": 299,
+      "originalPrice": 330,
+      "discountPercent": 10,
+      "rating": 3.8,
+      "ratingCount": 2226,
+      "description": "Red Printed Cotton T-Shirt - Everyday. designed for everyday comfort and easy styling. Suitable for everyday, casual wear.",
+      "category": "Kids",
+      "subCategory": "T-Shirts",
+      "gender": "Kids",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Yellow",
+        "Blue",
+        "Red",
+        "White"
+      ],
+      "selectedColor": "Red",
+      "material": "Cotton",
+      "occasion": [
+        "Everyday",
+        "Casual"
+      ],
+      "season": "Winter",
+      "stock": 16,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": true,
+      "isActive": true,
+      "imageAlt": "Red Printed Cotton T-Shirt - Everyday"
+    },
+    {
+      "id": "112",
+      "sku": "FS-KI-0112",
+      "brand": "H&M",
+      "name": "Blue Party Wear A-Line Dress - Modern",
+      "price": 699,
+      "originalPrice": 820,
+      "discountPercent": 15,
+      "rating": 3.9,
+      "ratingCount": 2356,
+      "description": "Blue Party Wear A-Line Dress - Modern. featuring a versatile silhouette for a contemporary wardrobe. Suitable for party, festive wear.",
+      "category": "Kids",
+      "subCategory": "Dresses",
+      "gender": "Kids",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Pink",
+        "Blue",
+        "Yellow"
+      ],
+      "selectedColor": "Blue",
+      "material": "Cotton Blend",
+      "occasion": [
+        "Party",
+        "Festive"
+      ],
+      "season": "All Season",
+      "stock": 73,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Blue Party Wear A-Line Dress - Modern"
+    },
+    {
+      "id": "113",
+      "sku": "FS-KI-0113",
+      "brand": "Mango Kids",
+      "name": "Blue Stretch Denim Jeans - Urban",
+      "price": 1299,
+      "originalPrice": 1620,
+      "discountPercent": 20,
+      "rating": 4,
+      "ratingCount": 1954,
+      "description": "Blue Stretch Denim Jeans - Urban. made with a comfortable feel and a finish suited to regular wear. Suitable for casual, everyday wear.",
+      "category": "Kids",
+      "subCategory": "Jeans",
+      "gender": "Kids",
+      "sizes": [
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Blue",
+        "Black"
+      ],
+      "selectedColor": "Blue",
+      "material": "Denim",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "All Season",
+      "stock": 31,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Blue Stretch Denim Jeans - Urban"
+    },
+    {
+      "id": "114",
+      "sku": "FS-KI-0114",
+      "brand": "Mini Klub",
+      "name": "Green T-Shirt and Shorts Set - Weekend",
+      "price": 699,
+      "originalPrice": 930,
+      "discountPercent": 25,
+      "rating": 4.1,
+      "ratingCount": 1955,
+      "description": "Green T-Shirt and Shorts Set - Weekend. an easy-to-pair wardrobe staple for casual and occasion styling. Suitable for casual, summer wear.",
+      "category": "Kids",
+      "subCategory": "Sets",
+      "gender": "Kids",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Green",
+        "Blue",
+        "Orange"
+      ],
+      "selectedColor": "Green",
+      "material": "Cotton",
+      "occasion": [
+        "Casual",
+        "Summer"
+      ],
+      "season": "Summer",
+      "stock": 52,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Green T-Shirt and Shorts Set - Weekend"
+    },
+    {
+      "id": "115",
+      "sku": "FS-KI-0115",
+      "brand": "Pantaloons Junior",
+      "name": "Blue Lightweight Casual Sneakers - Smart",
+      "price": 1299,
+      "originalPrice": 1860,
+      "discountPercent": 30,
+      "rating": 4.2,
+      "ratingCount": 797,
+      "description": "Blue Lightweight Casual Sneakers - Smart. combining practical details with a clean, versatile look. Suitable for everyday, casual wear.",
+      "category": "Kids",
+      "subCategory": "Footwear",
+      "gender": "Kids",
+      "sizes": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "1",
+        "2"
+      ],
+      "colors": [
+        "White",
+        "Blue",
+        "Pink"
+      ],
+      "selectedColor": "Blue",
+      "material": "Synthetic",
+      "occasion": [
+        "Everyday",
+        "Casual"
+      ],
+      "season": "Winter",
+      "stock": 12,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Blue Lightweight Casual Sneakers - Smart"
+    },
+    {
+      "id": "116",
+      "sku": "FS-KI-0116",
+      "brand": "YK",
+      "name": "White Printed Cotton T-Shirt - Everyday",
+      "price": 499,
+      "originalPrice": 770,
+      "discountPercent": 35,
+      "rating": 4.3,
+      "ratingCount": 415,
+      "description": "White Printed Cotton T-Shirt - Everyday. designed for everyday comfort and easy styling. Suitable for everyday, casual wear.",
+      "category": "Kids",
+      "subCategory": "T-Shirts",
+      "gender": "Kids",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Yellow",
+        "Blue",
+        "Red",
+        "White"
+      ],
+      "selectedColor": "White",
+      "material": "Cotton",
+      "occasion": [
+        "Everyday",
+        "Casual"
+      ],
+      "season": "All Season",
+      "stock": 84,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "White Printed Cotton T-Shirt - Everyday"
+    },
+    {
+      "id": "117",
+      "sku": "FS-KI-0117",
+      "brand": "H&M",
+      "name": "Pink Party Wear A-Line Dress - Modern",
+      "price": 1299,
+      "originalPrice": 1440,
+      "discountPercent": 10,
+      "rating": 4.4,
+      "ratingCount": 1783,
+      "description": "Pink Party Wear A-Line Dress - Modern. featuring a versatile silhouette for a contemporary wardrobe. Suitable for party, festive wear.",
+      "category": "Kids",
+      "subCategory": "Dresses",
+      "gender": "Kids",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y"
+      ],
+      "colors": [
+        "Pink",
+        "Blue",
+        "Yellow"
+      ],
+      "selectedColor": "Pink",
+      "material": "Cotton Blend",
+      "occasion": [
+        "Party",
+        "Festive"
+      ],
+      "season": "All Season",
+      "stock": 45,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Pink Party Wear A-Line Dress - Modern"
+    },
+    {
+      "id": "118",
+      "sku": "FS-KI-0118",
+      "brand": "Mango Kids",
+      "name": "Black Stretch Denim Jeans - Urban",
+      "price": 499,
+      "originalPrice": 590,
+      "discountPercent": 15,
+      "rating": 4.5,
+      "ratingCount": 1752,
+      "description": "Black Stretch Denim Jeans - Urban. made with a comfortable feel and a finish suited to regular wear. Suitable for casual, everyday wear.",
+      "category": "Kids",
+      "subCategory": "Jeans",
+      "gender": "Kids",
+      "sizes": [
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y",
+        "9-10Y"
+      ],
+      "colors": [
+        "Blue",
+        "Black"
+      ],
+      "selectedColor": "Black",
+      "material": "Denim",
+      "occasion": [
+        "Casual",
+        "Everyday"
+      ],
+      "season": "Summer",
+      "stock": 52,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Black Stretch Denim Jeans - Urban"
+    },
+    {
+      "id": "119",
+      "sku": "FS-KI-0119",
+      "brand": "Mini Klub",
+      "name": "Orange T-Shirt and Shorts Set - Weekend",
+      "price": 999,
+      "originalPrice": 1250,
+      "discountPercent": 20,
+      "rating": 4.6,
+      "ratingCount": 1930,
+      "description": "Orange T-Shirt and Shorts Set - Weekend. an easy-to-pair wardrobe staple for casual and occasion styling. Suitable for casual, summer wear.",
+      "category": "Kids",
+      "subCategory": "Sets",
+      "gender": "Kids",
+      "sizes": [
+        "2-3Y",
+        "3-4Y",
+        "4-5Y",
+        "5-6Y",
+        "7-8Y"
+      ],
+      "colors": [
+        "Green",
+        "Blue",
+        "Orange"
+      ],
+      "selectedColor": "Orange",
+      "material": "Cotton",
+      "occasion": [
+        "Casual",
+        "Summer"
+      ],
+      "season": "Winter",
+      "stock": 6,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "Orange T-Shirt and Shorts Set - Weekend"
+    },
+    {
+      "id": "120",
+      "sku": "FS-KI-0120",
+      "brand": "Pantaloons Junior",
+      "name": "White Lightweight Casual Sneakers - Smart",
+      "price": 499,
+      "originalPrice": 670,
+      "discountPercent": 25,
+      "rating": 4.7,
+      "ratingCount": 421,
+      "description": "White Lightweight Casual Sneakers - Smart. combining practical details with a clean, versatile look. Suitable for everyday, casual wear.",
+      "category": "Kids",
+      "subCategory": "Footwear",
+      "gender": "Kids",
+      "sizes": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "1",
+        "2"
+      ],
+      "colors": [
+        "White",
+        "Blue",
+        "Pink"
+      ],
+      "selectedColor": "White",
+      "material": "Synthetic",
+      "occasion": [
+        "Everyday",
+        "Casual"
+      ],
+      "season": "All Season",
+      "stock": 7,
+      "image": "https://assets.myntassets.com/f_webp,w_400,c_limit,fl_progressive,dpr_2.0/assets/images/2020/11/9/7e5d76b3-afd1-4e82-8eee-179269cbab1c1604906586871-40-Banner-CharacterStore.jpg",
+      "isFeatured": false,
+      "isActive": true,
+      "imageAlt": "White Lightweight Casual Sneakers - Smart"
+    }
+  ],
+  "cartItems": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
